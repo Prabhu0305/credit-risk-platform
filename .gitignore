@@ -4,20 +4,20 @@ kaggle.json
 
 # environments / tools
 .venv/
-tools/
+/tools/
 __pycache__/
 *.pyc
 .pytest_cache/
 .ruff_cache/
 
 # data & generated artifacts (reproducible from the pipeline)
-data/raw/
-data/interim/
-data/features/
-data/monitoring/
-mlruns/
-mlflow.db
-artifacts/
-models/
+/data/raw/
+/data/interim/
+/data/features/
+/data/monitoring/
+/mlruns/
+/mlflow.db
+/artifacts/
+/models/
 *.egg-info/
-mlartifacts/
+/mlartifacts/
