@@ -1,0 +1,84 @@
+{
+  "status": "ALERT",
+  "rows": 46502,
+  "mean_pred_ref": 0.07968200163742944,
+  "mean_pred_cur": 0.07598055544842176,
+  "prediction_psi": 0.0018,
+  "evidently": {
+    "drift_share": 0.08,
+    "drifted_count": 6,
+    "prediction_drift": {
+      "method": "Wasserstein distance (normed)",
+      "value": 0.03992,
+      "threshold": 0.1,
+      "drifted": false
+    },
+    "drifted_features": [
+      "amt_income_total",
+      "annuity_income_ratio",
+      "bureau_enquiries_year",
+      "contract_type",
+      "credit_income_ratio",
+      "income_per_family_member"
+    ]
+  },
+  "top_psi": {
+    "amt_income_total": 0.2847,
+    "contract_type": 0.2253,
+    "ext_source_3": 0.1865,
+    "annuity_income_ratio": 0.1831,
+    "income_per_family_member": 0.1339,
+    "credit_income_ratio": 0.1135,
+    "bureau_enquiries_year": 0.0899,
+    "bureau_debt_income_ratio": 0.0163,
+    "ext_source_min": 0.0105,
+    "ext_source_mean": 0.0034
+  },
+  "alerts": [
+    {
+      "level": "ALERT",
+      "check": "feature_psi",
+      "feature": "amt_income_total",
+      "value": 0.2847
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "contract_type",
+      "value": 0.2253
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "ext_source_3",
+      "value": 0.1865
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "annuity_income_ratio",
+      "value": 0.1831
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "income_per_family_member",
+      "value": 0.1339
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "credit_income_ratio",
+      "value": 0.1135
+    },
+    {
+      "level": "ALERT",
+      "check": "missing_rate_increase",
+      "feature": "ext_source_3",
+      "value": 0.1952
+    }
+  ],
+  "n_alerts": 2,
+  "n_warnings": 5,
+  "roc_auc_on_batch": 0.7764
+}

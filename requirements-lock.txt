@@ -123,7 +123,7 @@ opentelemetry-sdk==1.45.2
 opentelemetry-semantic-conventions==0.66b2
 orjson==3.13.0
 packaging==26.4
-pandas==3.1.2
+pandas==2.3.3
 pandera==0.36.0
 pathspec==1.1.1
 patsy==1.0.3

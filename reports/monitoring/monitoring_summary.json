@@ -1,0 +1,49 @@
+{
+  "model_uri": "models:/credit-risk-default@champion",
+  "reference_rows": 46090,
+  "thresholds": {
+    "psi_warn": 0.1,
+    "psi_alert": 0.25,
+    "drift_share_alert": 0.3,
+    "prediction_psi_alert": 0.2,
+    "missing_rate_increase_alert": 0.1
+  },
+  "batches": {
+    "control_val": {
+      "status": "OK",
+      "rows": 46502,
+      "prediction_psi": 0.0005,
+      "n_alerts": 0,
+      "n_warnings": 0,
+      "mean_pred_ref": 0.07968200163742944,
+      "mean_pred_cur": 0.07947794670600172,
+      "drift_share": 0.0,
+      "screenshot": true,
+      "roc_auc_on_batch": 0.7802
+    },
+    "kaggle_application_test": {
+      "status": "ALERT",
+      "rows": 48744,
+      "prediction_psi": 0.0056,
+      "n_alerts": 4,
+      "n_warnings": 3,
+      "mean_pred_ref": 0.07968200163742944,
+      "mean_pred_cur": 0.07290170077986345,
+      "drift_share": 0.2,
+      "screenshot": true,
+      "roc_auc_on_batch": null
+    },
+    "simulated_shift": {
+      "status": "ALERT",
+      "rows": 46502,
+      "prediction_psi": 0.0018,
+      "n_alerts": 2,
+      "n_warnings": 5,
+      "mean_pred_ref": 0.07968200163742944,
+      "mean_pred_cur": 0.07598055544842176,
+      "drift_share": 0.08,
+      "screenshot": true,
+      "roc_auc_on_batch": 0.7764
+    }
+  }
+}

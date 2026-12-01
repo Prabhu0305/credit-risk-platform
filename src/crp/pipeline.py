@@ -6,6 +6,8 @@
     python -m crp.pipeline train         # logreg + LightGBM -> MLflow, register champion
     python -m crp.pipeline evaluate      # test metrics, segments, calibration, SHAP
     python -m crp.pipeline embed         # autoencoder embeddings + FAISS similar-applicant eval
+    python -m crp.pipeline monitor       # Evidently drift + PSI alerts on later / shifted batches
+    python -m crp.pipeline all           # every stage in order
 """
 from __future__ import annotations
 
@@ -54,8 +56,14 @@ def stage_embed(cfg):
     evaluate_embeddings(cfg)
 
 
+def stage_monitor(cfg):
+    from crp.monitoring.drift import run_monitoring
+    run_monitoring(cfg)
+
+
 STAGES = {"validate": stage_validate, "features": stage_features, "leakage": stage_leakage,
-          "train": stage_train, "evaluate": stage_evaluate, "embed": stage_embed}
+          "train": stage_train, "evaluate": stage_evaluate, "embed": stage_embed,
+          "monitor": stage_monitor}
 
 
 def main(argv=None) -> int:

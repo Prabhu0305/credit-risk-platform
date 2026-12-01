@@ -27,6 +27,8 @@ def load_config(path: str | os.PathLike | None = None) -> dict[str, Any]:
     # Resolve relative paths against the repo root (or the config's project root).
     cfg["paths"] = {k: str((base / v).resolve()) if not Path(v).is_absolute() else v
                     for k, v in cfg["paths"].items()}
+    if uri := os.environ.get("MLFLOW_TRACKING_URI"):   # e.g. http://mlflow:5000 in docker-compose
+        cfg["mlflow"]["tracking_uri"] = uri
     return cfg
 
 

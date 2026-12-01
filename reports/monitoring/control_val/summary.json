@@ -1,0 +1,34 @@
+{
+  "status": "OK",
+  "rows": 46502,
+  "mean_pred_ref": 0.07968200163742944,
+  "mean_pred_cur": 0.07947794670600172,
+  "prediction_psi": 0.0005,
+  "evidently": {
+    "drift_share": 0.0,
+    "drifted_count": 0,
+    "prediction_drift": {
+      "method": "Wasserstein distance (normed)",
+      "value": 0.00513,
+      "threshold": 0.1,
+      "drifted": false
+    },
+    "drifted_features": []
+  },
+  "top_psi": {
+    "organization_type": 0.0023,
+    "occupation_type": 0.0009,
+    "employed_years": 0.0009,
+    "ext_source_mean": 0.0008,
+    "age_years": 0.0006,
+    "ext_source_min": 0.0006,
+    "bureau_active_debt_total": 0.0006,
+    "bureau_debt_income_ratio": 0.0006,
+    "amt_income_total": 0.0005,
+    "credit_goods_ratio": 0.0005
+  },
+  "alerts": [],
+  "n_alerts": 0,
+  "n_warnings": 0,
+  "roc_auc_on_batch": 0.7802
+}

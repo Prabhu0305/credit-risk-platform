@@ -1,0 +1,92 @@
+{
+  "status": "ALERT",
+  "rows": 48744,
+  "mean_pred_ref": 0.07968200163742944,
+  "mean_pred_cur": 0.07290170077986345,
+  "prediction_psi": 0.0056,
+  "evidently": {
+    "drift_share": 0.2,
+    "drifted_count": 15,
+    "prediction_drift": {
+      "method": "Wasserstein distance (normed)",
+      "value": 0.07312,
+      "threshold": 0.1,
+      "drifted": false
+    },
+    "drifted_features": [
+      "amt_credit",
+      "annuity_credit_ratio",
+      "bureau_bb_dpd_rate",
+      "bureau_bb_dpd_rate_12m",
+      "bureau_bb_worst_status",
+      "bureau_prolong_total",
+      "cc_atm_drawings_mean",
+      "cc_utilisation_mean",
+      "contract_type",
+      "credit_income_ratio",
+      "document_count",
+      "phone_change_years",
+      "pos_remaining_instalments",
+      "prev_app_count",
+      "prev_approved_rate"
+    ]
+  },
+  "top_psi": {
+    "bureau_bb_dpd_rate_12m": 1.584,
+    "bureau_bb_dpd_rate": 1.5713,
+    "bureau_bb_worst_status": 1.5517,
+    "annuity_credit_ratio": 1.0002,
+    "contract_type": 0.216,
+    "document_count": 0.16,
+    "credit_income_ratio": 0.1107,
+    "ext_source_1": 0.0855,
+    "amt_credit": 0.0788,
+    "id_publish_years": 0.072
+  },
+  "alerts": [
+    {
+      "level": "ALERT",
+      "check": "feature_psi",
+      "feature": "bureau_bb_dpd_rate_12m",
+      "value": 1.584
+    },
+    {
+      "level": "ALERT",
+      "check": "feature_psi",
+      "feature": "bureau_bb_dpd_rate",
+      "value": 1.5713
+    },
+    {
+      "level": "ALERT",
+      "check": "feature_psi",
+      "feature": "bureau_bb_worst_status",
+      "value": 1.5517
+    },
+    {
+      "level": "ALERT",
+      "check": "feature_psi",
+      "feature": "annuity_credit_ratio",
+      "value": 1.0002
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "contract_type",
+      "value": 0.216
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "document_count",
+      "value": 0.16
+    },
+    {
+      "level": "WARN",
+      "check": "feature_psi",
+      "feature": "credit_income_ratio",
+      "value": 0.1107
+    }
+  ],
+  "n_alerts": 4,
+  "n_warnings": 3
+}
