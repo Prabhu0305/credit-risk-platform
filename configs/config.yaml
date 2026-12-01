@@ -47,6 +47,12 @@ split:
 leakage:
   max_single_feature_auc: 0.70   # |AUC - 0.5| + 0.5 above this is flagged as suspicious
   max_abs_target_corr: 0.30
+  # Flagged features are blocked until a human reviews them and records the reason here.
+  reviewed_allowlist:
+    ext_source_mean: >-
+      Reviewed 2026-12-01. Mean of EXT_SOURCE_1..3, external credit scores supplied with the
+      application (available before the decision, not derived from the outcome). AUC 0.717 vs
+      0.66-0.68 for the individual scores; |Spearman| 0.20 is below the 0.30 limit. Kept.
 
 model:
   target: TARGET

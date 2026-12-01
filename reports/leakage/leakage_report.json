@@ -1,0 +1,115 @@
+{
+  "split": {
+    "sizes": {
+      "train": 214919,
+      "val": 46502,
+      "test": 46090
+    },
+    "default_rate": {
+      "train": 0.08051,
+      "val": 0.08118,
+      "test": 0.08128
+    },
+    "id_overlap": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    }
+  },
+  "target_proxy": {
+    "thresholds": {
+      "auc": 0.7,
+      "abs_spearman": 0.3
+    },
+    "flagged": {
+      "ext_source_mean": {
+        "auc": 0.7172,
+        "abs_spearman": 0.2048,
+        "null_rate": 0.0005,
+        "status": "reviewed: Reviewed 2026-12-01. Mean of EXT_SOURCE_1..3, external credit scores supplied with the application (available before the decision, not derived from the outcome). AUC 0.717 vs 0.66-0.68 for the individual scores; |Spearman| 0.20 is below the 0.30 limit. Kept."
+      }
+    },
+    "top10_by_auc": {
+      "ext_source_mean": {
+        "auc": 0.7172,
+        "abs_spearman": 0.2048,
+        "null_rate": 0.0005
+      },
+      "ext_source_min": {
+        "auc": 0.6913,
+        "abs_spearman": 0.1803,
+        "null_rate": 0.0005
+      },
+      "ext_source_3": {
+        "auc": 0.6791,
+        "abs_spearman": 0.1658,
+        "null_rate": 0.1972
+      },
+      "ext_source_1": {
+        "auc": 0.6638,
+        "abs_spearman": 0.1494,
+        "null_rate": 0.5639
+      },
+      "ext_source_2": {
+        "auc": 0.6569,
+        "abs_spearman": 0.1479,
+        "null_rate": 0.0022
+      },
+      "cc_utilisation_last": {
+        "auc": 0.6556,
+        "abs_spearman": 0.169,
+        "null_rate": 0.7866
+      },
+      "cc_utilisation_mean": {
+        "auc": 0.6309,
+        "abs_spearman": 0.1294,
+        "null_rate": 0.721
+      },
+      "cc_utilisation_max": {
+        "auc": 0.6118,
+        "abs_spearman": 0.1106,
+        "null_rate": 0.721
+      },
+      "bureau_debt_utilisation": {
+        "auc": 0.5821,
+        "abs_spearman": 0.0782,
+        "null_rate": 0.3379
+      },
+      "age_years": {
+        "auc": 0.5819,
+        "abs_spearman": 0.0772,
+        "null_rate": 0.0
+      }
+    }
+  },
+  "point_in_time": {
+    "violations": [],
+    "exposure_applicants_changed_without_cutoff": {
+      "bureau_bb_dpd_rate": 47833,
+      "bureau_bb_dpd_rate_12m": 24219,
+      "bureau_bb_worst_status": 1015,
+      "bureau_credit_count": 17,
+      "bureau_active_count": 17,
+      "bureau_credit_sum_mean": 17,
+      "bureau_active_debt_total": 17,
+      "bureau_debt_utilisation": 17,
+      "bureau_debt_income_ratio": 17,
+      "bureau_credit_sum_max": 13,
+      "bureau_days_since_last_credit": 7,
+      "bureau_history_length_days": 2,
+      "bureau_prolong_total": 1
+    },
+    "raw_post_application_rows": {
+      "bureau: credit opened after application (DAYS_CREDIT > 0)": 0,
+      "bureau: record refreshed after application (DAYS_CREDIT_UPDATE > 0)": 17,
+      "bureau_balance: application month or later (MONTHS_BALANCE >= 0)": 610965,
+      "previous_application: decision on/after application (DAYS_DECISION >= 0)": 0,
+      "previous_application: 365243 sentinel in DAYS_FIRST_DUE (reads as +1000 years)": 40645,
+      "installments: instalment due on/after application": 0,
+      "installments: payment on/after application": 0,
+      "credit_card_balance: month >= 0": 0,
+      "pos_cash_balance: month >= 0": 0
+    }
+  },
+  "passed": true
+}

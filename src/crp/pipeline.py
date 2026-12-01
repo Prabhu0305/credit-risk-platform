@@ -2,6 +2,7 @@
 
     python -m crp.pipeline validate      # ingest raw CSV -> parquet, validate, dataset cards
     python -m crp.pipeline features      # SQL/PySpark features -> data/features/v<version>/
+    python -m crp.pipeline leakage       # split hygiene, target-proxy and point-in-time checks
 """
 from __future__ import annotations
 
@@ -28,7 +29,12 @@ def stage_features(cfg):
     build_features(cfg)
 
 
-STAGES = {"validate": stage_validate, "features": stage_features}
+def stage_leakage(cfg):
+    from crp.leakage import run_leakage_checks
+    run_leakage_checks(cfg)
+
+
+STAGES = {"validate": stage_validate, "features": stage_features, "leakage": stage_leakage}
 
 
 def main(argv=None) -> int:
