@@ -1,0 +1,54 @@
+{
+  "applicants_sql": 339587,
+  "applicants_spark": 339587,
+  "unmatched": 0,
+  "seconds_spark": 35.6,
+  "seconds_duckdb": 6.1,
+  "features": {
+    "inst_count": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_late_rate": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_late_rate_6m": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_late_rate_12m": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_dpd_max": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_dpd_mean_12m": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_underpaid_rate": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_paid_ratio_mean": {
+      "null_mismatch": 0,
+      "max_abs_diff": 2.842170943040401e-14
+    },
+    "inst_days_since_last_payment": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_dpd_worsening_rate": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    },
+    "inst_max_late_streak": {
+      "null_mismatch": 0,
+      "max_abs_diff": 0.0
+    }
+  },
+  "passed": true
+}

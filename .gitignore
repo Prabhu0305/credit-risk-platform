@@ -19,3 +19,5 @@ mlruns/
 mlflow.db
 artifacts/
 models/
+*.egg-info/
+mlartifacts/

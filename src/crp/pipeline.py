@@ -1,6 +1,7 @@
 """Pipeline CLI. Each stage is independently runnable and idempotent:
 
     python -m crp.pipeline validate      # ingest raw CSV -> parquet, validate, dataset cards
+    python -m crp.pipeline features      # SQL/PySpark features -> data/features/v<version>/
 """
 from __future__ import annotations
 
@@ -22,7 +23,12 @@ def stage_validate(cfg):
     build_cards(cfg)
 
 
-STAGES = {"validate": stage_validate}
+def stage_features(cfg):
+    from crp.features.build import build_features
+    build_features(cfg)
+
+
+STAGES = {"validate": stage_validate, "features": stage_features}
 
 
 def main(argv=None) -> int:

@@ -1,0 +1,93 @@
+# Feature registry - every column in data/features/v*/features.parquet must be declared here
+# (enforced by crp.features.registry.check_against_registry at build time and in tests).
+# Point-in-time rule for all history features: only events before the application date
+# (day < 0 / month < 0; bureau credits refreshed after the application are excluded).
+version: "1.0.0"
+defaults: &d {owner: credit-risk-data-team, version: "1.0.0"}
+
+features:
+  # ---------------- application (static at application time) ----------------
+  - {<<: *d, name: contract_type, group: application, dtype: categorical, source_tables: [application], definition: "NAME_CONTRACT_TYPE (Cash loans / Revolving loans)"}
+  - {<<: *d, name: income_type, group: application, dtype: categorical, source_tables: [application], definition: "NAME_INCOME_TYPE (Working, Pensioner, ...)"}
+  - {<<: *d, name: education_type, group: application, dtype: categorical, source_tables: [application], definition: "NAME_EDUCATION_TYPE"}
+  - {<<: *d, name: housing_type, group: application, dtype: categorical, source_tables: [application], definition: "NAME_HOUSING_TYPE"}
+  - {<<: *d, name: occupation_type, group: application, dtype: categorical, source_tables: [application], definition: "OCCUPATION_TYPE (NULL = not provided)"}
+  - {<<: *d, name: organization_type, group: application, dtype: categorical, source_tables: [application], definition: "ORGANIZATION_TYPE (58 levels; XNA = pensioner/unemployed)"}
+  - {<<: *d, name: amt_income_total, group: application, dtype: numeric, source_tables: [application], definition: "Declared annual income"}
+  - {<<: *d, name: amt_credit, group: application, dtype: numeric, source_tables: [application], definition: "Requested credit amount"}
+  - {<<: *d, name: credit_income_ratio, group: ratio, dtype: numeric, source_tables: [application], definition: "AMT_CREDIT / AMT_INCOME_TOTAL - leverage of the request"}
+  - {<<: *d, name: annuity_income_ratio, group: ratio, dtype: numeric, source_tables: [application], definition: "AMT_ANNUITY / AMT_INCOME_TOTAL - payment-to-income (affordability)"}
+  - {<<: *d, name: credit_goods_ratio, group: ratio, dtype: numeric, source_tables: [application], definition: "AMT_CREDIT / AMT_GOODS_PRICE - financing above the goods value"}
+  - {<<: *d, name: annuity_credit_ratio, group: ratio, dtype: numeric, source_tables: [application], definition: "AMT_ANNUITY / AMT_CREDIT - payment rate, inverse of loan term"}
+  - {<<: *d, name: income_per_family_member, group: ratio, dtype: numeric, source_tables: [application], definition: "AMT_INCOME_TOTAL / CNT_FAM_MEMBERS"}
+  - {<<: *d, name: age_years, group: application, dtype: numeric, source_tables: [application], definition: "-DAYS_BIRTH / 365.25"}
+  - {<<: *d, name: employed_years, group: application, dtype: numeric, source_tables: [application], definition: "-DAYS_EMPLOYED / 365.25; NULL when DAYS_EMPLOYED is the 365243 sentinel"}
+  - {<<: *d, name: employed_age_ratio, group: ratio, dtype: numeric, source_tables: [application], definition: "DAYS_EMPLOYED / DAYS_BIRTH - share of life employed; NULL on sentinel"}
+  - {<<: *d, name: employment_sentinel_flag, group: application, dtype: numeric, source_tables: [application], definition: "1 if DAYS_EMPLOYED = 365243 (pensioner / unemployed)"}
+  - {<<: *d, name: id_publish_years, group: recency, dtype: numeric, source_tables: [application], definition: "Years since the ID document was last changed"}
+  - {<<: *d, name: phone_change_years, group: recency, dtype: numeric, source_tables: [application], definition: "Years since the phone number was last changed"}
+  - {<<: *d, name: cnt_children, group: application, dtype: numeric, source_tables: [application], definition: "Number of children"}
+  - {<<: *d, name: ext_source_1, group: external_score, dtype: numeric, source_tables: [application], definition: "Normalised external score 1 (56% missing)"}
+  - {<<: *d, name: ext_source_2, group: external_score, dtype: numeric, source_tables: [application], definition: "Normalised external score 2"}
+  - {<<: *d, name: ext_source_3, group: external_score, dtype: numeric, source_tables: [application], definition: "Normalised external score 3 (20% missing)"}
+  - {<<: *d, name: ext_source_mean, group: external_score, dtype: numeric, source_tables: [application], definition: "Mean of available EXT_SOURCE_1..3 (NULLs ignored)"}
+  - {<<: *d, name: ext_source_min, group: external_score, dtype: numeric, source_tables: [application], definition: "Minimum of available EXT_SOURCE_1..3"}
+  - {<<: *d, name: region_rating_client, group: application, dtype: numeric, source_tables: [application], definition: "Home Credit's region rating (1 best - 3 worst); also the 'region' segment"}
+  - {<<: *d, name: document_count, group: application, dtype: numeric, source_tables: [application], definition: "Sum of FLAG_DOCUMENT_2..21 - documents provided"}
+  - {<<: *d, name: bureau_enquiries_year, group: recency, dtype: numeric, source_tables: [application], definition: "AMT_REQ_CREDIT_BUREAU_YEAR - bureau enquiries in the year before application"}
+
+  # ---------------- credit bureau ----------------
+  - {<<: *d, name: bureau_credit_count, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "count of bureau credits opened before application"}
+  - {<<: *d, name: bureau_active_count, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "count of credits with CREDIT_ACTIVE = Active"}
+  - {<<: *d, name: bureau_credit_sum_mean, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "mean AMT_CREDIT_SUM across bureau credits"}
+  - {<<: *d, name: bureau_credit_sum_max, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "max AMT_CREDIT_SUM across bureau credits"}
+  - {<<: *d, name: bureau_active_debt_total, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "sum AMT_CREDIT_SUM_DEBT over active credits (0 if none)"}
+  - {<<: *d, name: bureau_debt_utilisation, group: ratio, dtype: numeric, source_tables: [bureau], definition: "sum debt / sum credit amount over active credits - debt utilisation"}
+  - {<<: *d, name: bureau_max_overdue, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "max AMT_CREDIT_MAX_OVERDUE ever recorded"}
+  - {<<: *d, name: bureau_prolong_total, group: aggregation, dtype: numeric, source_tables: [bureau], definition: "sum CNT_CREDIT_PROLONG - number of loan prolongations"}
+  - {<<: *d, name: bureau_days_since_last_credit, group: recency, dtype: numeric, source_tables: [bureau], definition: "-max(DAYS_CREDIT): days since the most recent bureau credit was opened"}
+  - {<<: *d, name: bureau_history_length_days, group: recency, dtype: numeric, source_tables: [bureau], definition: "-min(DAYS_CREDIT): length of credit history"}
+  - {<<: *d, name: bureau_bb_dpd_rate, group: behaviour, dtype: numeric, source_tables: [bureau, bureau_balance], definition: "share of bureau months with STATUS 1-5 (any DPD), months < 0"}
+  - {<<: *d, name: bureau_bb_dpd_rate_12m, group: behaviour, dtype: numeric, source_tables: [bureau, bureau_balance], definition: "share of bureau months with DPD in months -12..-1"}
+  - {<<: *d, name: bureau_bb_worst_status, group: behaviour, dtype: numeric, source_tables: [bureau, bureau_balance], definition: "worst DPD bucket ever (0 none - 5 = 120+ DPD / written off)"}
+  - {<<: *d, name: bureau_debt_income_ratio, group: ratio, dtype: numeric, source_tables: [bureau, application], definition: "bureau_active_debt_total / AMT_INCOME_TOTAL - external debt-to-income"}
+
+  # ---------------- previous applications ----------------
+  - {<<: *d, name: prev_app_count, group: aggregation, dtype: numeric, source_tables: [previous_application], definition: "count of previous Home Credit applications"}
+  - {<<: *d, name: prev_approved_rate, group: aggregation, dtype: numeric, source_tables: [previous_application], definition: "share of previous applications approved"}
+  - {<<: *d, name: prev_refused_rate, group: aggregation, dtype: numeric, source_tables: [previous_application], definition: "share of previous applications refused"}
+  - {<<: *d, name: prev_refused_count_12m, group: behaviour, dtype: numeric, source_tables: [previous_application], definition: "refusals with DAYS_DECISION in the last 365 days"}
+  - {<<: *d, name: prev_approved_credit_mean, group: aggregation, dtype: numeric, source_tables: [previous_application], definition: "mean AMT_CREDIT of approved previous applications"}
+  - {<<: *d, name: prev_app_credit_ratio_mean, group: ratio, dtype: numeric, source_tables: [previous_application], definition: "mean AMT_APPLICATION / AMT_CREDIT - asked vs granted"}
+  - {<<: *d, name: prev_days_since_last_decision, group: recency, dtype: numeric, source_tables: [previous_application], definition: "-max(DAYS_DECISION): days since last previous decision"}
+  - {<<: *d, name: prev_term_mean, group: aggregation, dtype: numeric, source_tables: [previous_application], definition: "mean CNT_PAYMENT (term in months) of previous applications"}
+
+  # ---------------- instalment repayment behaviour (window functions) ----------------
+  - {<<: *d, name: inst_count, group: aggregation, dtype: numeric, source_tables: [installments_payments], definition: "instalments due before application (partial payments collapsed per instalment)"}
+  - {<<: *d, name: inst_late_rate, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "share of instalments paid after the due date (or unpaid)"}
+  - {<<: *d, name: inst_late_rate_6m, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "late share for instalments due in the last 182 days", window: 6m}
+  - {<<: *d, name: inst_late_rate_12m, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "late share for instalments due in the last 365 days", window: 12m}
+  - {<<: *d, name: inst_dpd_max, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "max days past due on any instalment"}
+  - {<<: *d, name: inst_dpd_mean_12m, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "mean days past due over the last 365 days", window: 12m}
+  - {<<: *d, name: inst_underpaid_rate, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "share of instalments where total paid < amount due"}
+  - {<<: *d, name: inst_paid_ratio_mean, group: ratio, dtype: numeric, source_tables: [installments_payments], definition: "mean (amount paid / amount due) per instalment"}
+  - {<<: *d, name: inst_days_since_last_payment, group: recency, dtype: numeric, source_tables: [installments_payments], definition: "-max(DAYS_ENTRY_PAYMENT): days since the last repayment"}
+  - {<<: *d, name: inst_dpd_worsening_rate, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "share of instalments whose DPD exceeds the previous instalment of the same loan (LAG window) - deterioration trend"}
+  - {<<: *d, name: inst_max_late_streak, group: behaviour, dtype: numeric, source_tables: [installments_payments], definition: "longest run of consecutive late instalments on one loan (ROW_NUMBER gaps-and-islands)"}
+
+  # ---------------- POS / cash loans ----------------
+  - {<<: *d, name: pos_loan_count, group: aggregation, dtype: numeric, source_tables: [pos_cash_balance], definition: "distinct previous POS/cash loans with monthly history"}
+  - {<<: *d, name: pos_dpd_rate, group: behaviour, dtype: numeric, source_tables: [pos_cash_balance], definition: "share of loan-months with SK_DPD > 0"}
+  - {<<: *d, name: pos_dpd_rate_12m, group: behaviour, dtype: numeric, source_tables: [pos_cash_balance], definition: "share of loan-months with DPD in months -12..-1", window: 12m}
+  - {<<: *d, name: pos_dpd_max, group: behaviour, dtype: numeric, source_tables: [pos_cash_balance], definition: "max SK_DPD"}
+  - {<<: *d, name: pos_remaining_instalments, group: recency, dtype: numeric, source_tables: [pos_cash_balance], definition: "sum of CNT_INSTALMENT_FUTURE at each loan's latest month (ROW_NUMBER) - outstanding obligations"}
+  - {<<: *d, name: pos_completed_ratio, group: recency, dtype: numeric, source_tables: [pos_cash_balance], definition: "share of loans whose latest status is Completed"}
+
+  # ---------------- credit cards ----------------
+  - {<<: *d, name: cc_utilisation_mean, group: ratio, dtype: numeric, source_tables: [credit_card_balance], definition: "mean AMT_BALANCE / AMT_CREDIT_LIMIT_ACTUAL over card-months"}
+  - {<<: *d, name: cc_utilisation_max, group: ratio, dtype: numeric, source_tables: [credit_card_balance], definition: "max monthly card utilisation"}
+  - {<<: *d, name: cc_utilisation_last, group: recency, dtype: numeric, source_tables: [credit_card_balance], definition: "utilisation at each card's latest month (ROW_NUMBER), averaged over cards"}
+  - {<<: *d, name: cc_dpd_rate, group: behaviour, dtype: numeric, source_tables: [credit_card_balance], definition: "share of card-months with SK_DPD > 0"}
+  - {<<: *d, name: cc_dpd_rate_6m, group: behaviour, dtype: numeric, source_tables: [credit_card_balance], definition: "share of card-months with DPD in months -6..-1", window: 6m}
+  - {<<: *d, name: cc_min_payment_miss_rate, group: behaviour, dtype: numeric, source_tables: [credit_card_balance], definition: "share of months where payment < required minimum instalment"}
+  - {<<: *d, name: cc_atm_drawings_mean, group: aggregation, dtype: numeric, source_tables: [credit_card_balance], definition: "mean monthly ATM cash withdrawals"}
