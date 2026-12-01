@@ -1,0 +1,65 @@
+{
+  "logreg": {
+    "run_id": "640decd750d64548a3049ecb697248c7",
+    "model_uri": "models:/m-f0cfb90773d247f48a0c3bfbef998811",
+    "val": {
+      "roc_auc": 0.7636607030900169,
+      "gini": 0.5273214061800338,
+      "pr_auc": 0.25028978378025646,
+      "ks": 0.3966065535123114,
+      "brier": 0.06779875420157658,
+      "ece": 0.003098509698158286,
+      "recall_at_approval": 0.5319205298013245,
+      "bad_rate_approved": 0.04749872315260342,
+      "approval_rate_actual": 0.7999870973291472,
+      "base_rate": 0.081179304115952
+    },
+    "test": {
+      "roc_auc": 0.771953475608569,
+      "gini": 0.543906951217138,
+      "pr_auc": 0.2641752061488153,
+      "ks": 0.4019530398518669,
+      "brier": 0.0672412949875212,
+      "ece": 0.002603199899371465,
+      "recall_at_approval": 0.5469834490122798,
+      "bad_rate_approved": 0.046154264577893823,
+      "approval_rate_actual": 0.7977435452375786,
+      "base_rate": 0.08127576480798437
+    },
+    "approval_threshold": 0.12087042536172897,
+    "fit_seconds": 12.3
+  },
+  "lightgbm": {
+    "run_id": "e8d2d1b4aa38444db865088db63be7b9",
+    "model_uri": "models:/m-7efb1f31fb84438190bd7a4cf6747d88",
+    "val": {
+      "roc_auc": 0.7801960173142996,
+      "gini": 0.5603920346285991,
+      "pr_auc": 0.27962664361959166,
+      "ks": 0.42549749007133997,
+      "brier": 0.06647777908062975,
+      "ece": 0.003752461116032189,
+      "recall_at_approval": 0.5528476821192053,
+      "bad_rate_approved": 0.04537512432461493,
+      "approval_rate_actual": 0.7999870973291472,
+      "base_rate": 0.081179304115952
+    },
+    "test": {
+      "roc_auc": 0.7899433682722115,
+      "gini": 0.5798867365444229,
+      "pr_auc": 0.28619584708162216,
+      "ks": 0.43526246624776865,
+      "brier": 0.06608151345034807,
+      "ece": 0.0028222509467933756,
+      "recall_at_approval": 0.5670048051254671,
+      "bad_rate_approved": 0.04397689992679554,
+      "approval_rate_actual": 0.8002386634844869,
+      "base_rate": 0.08127576480798437
+    },
+    "approval_threshold": 0.11835027813057392,
+    "fit_seconds": 21.6,
+    "best_iteration": 987
+  },
+  "champion": "lightgbm",
+  "registered_version": 2
+}

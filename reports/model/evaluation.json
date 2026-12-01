@@ -1,0 +1,464 @@
+{
+  "champion": "lightgbm",
+  "model_uri": "models:/credit-risk-default@champion",
+  "registered_version": 2,
+  "approval_threshold": 0.11835027813057392,
+  "test": {
+    "logreg": {
+      "roc_auc": 0.771953475608569,
+      "gini": 0.543906951217138,
+      "pr_auc": 0.2641752061488153,
+      "ks": 0.4019530398518669,
+      "brier": 0.0672412949875212,
+      "ece": 0.002603199899371465,
+      "recall_at_approval": 0.5469834490122798,
+      "bad_rate_approved": 0.046154264577893823,
+      "approval_rate_actual": 0.7977435452375786,
+      "base_rate": 0.08127576480798437
+    },
+    "lightgbm": {
+      "roc_auc": 0.7899433682722115,
+      "gini": 0.5798867365444229,
+      "pr_auc": 0.28619584708162216,
+      "ks": 0.43526246624776865,
+      "brier": 0.06608151345034807,
+      "ece": 0.0028222509467933756,
+      "recall_at_approval": 0.5670048051254671,
+      "bad_rate_approved": 0.04397689992679554,
+      "approval_rate_actual": 0.8002386634844869,
+      "base_rate": 0.08127576480798437
+    }
+  },
+  "val": {
+    "logreg": {
+      "roc_auc": 0.7636607030900169,
+      "gini": 0.5273214061800338,
+      "pr_auc": 0.25028978378025646,
+      "ks": 0.3966065535123114,
+      "brier": 0.06779875420157658,
+      "ece": 0.003098509698158286,
+      "recall_at_approval": 0.5319205298013245,
+      "bad_rate_approved": 0.04749872315260342,
+      "approval_rate_actual": 0.7999870973291472,
+      "base_rate": 0.081179304115952
+    },
+    "lightgbm": {
+      "roc_auc": 0.7801960173142996,
+      "gini": 0.5603920346285991,
+      "pr_auc": 0.27962664361959166,
+      "ks": 0.42549749007133997,
+      "brier": 0.06647777908062975,
+      "ece": 0.003752461116032189,
+      "recall_at_approval": 0.5528476821192053,
+      "bad_rate_approved": 0.04537512432461493,
+      "approval_rate_actual": 0.7999870973291472,
+      "base_rate": 0.081179304115952
+    }
+  },
+  "calibration": {
+    "logreg": [
+      {
+        "bin": 0,
+        "mean_pred": 0.01005104695080835,
+        "observed": 0.011499240616185723,
+        "n": 4609
+      },
+      {
+        "bin": 1,
+        "mean_pred": 0.01840631783255646,
+        "observed": 0.01909307875894988,
+        "n": 4609
+      },
+      {
+        "bin": 2,
+        "mean_pred": 0.026056589519321834,
+        "observed": 0.02278151442829247,
+        "n": 4609
+      },
+      {
+        "bin": 3,
+        "mean_pred": 0.03468991720871038,
+        "observed": 0.03362985463224127,
+        "n": 4609
+      },
+      {
+        "bin": 4,
+        "mean_pred": 0.045116984902067,
+        "observed": 0.04013885875461055,
+        "n": 4609
+      },
+      {
+        "bin": 5,
+        "mean_pred": 0.058363228535074786,
+        "observed": 0.06422217400737687,
+        "n": 4609
+      },
+      {
+        "bin": 6,
+        "mean_pred": 0.07653662695401048,
+        "observed": 0.07767411586027338,
+        "n": 4609
+      },
+      {
+        "bin": 7,
+        "mean_pred": 0.10332061262099249,
+        "observed": 0.10240833152527663,
+        "n": 4609
+      },
+      {
+        "bin": 8,
+        "mean_pred": 0.14983133473659188,
+        "observed": 0.14905619440225645,
+        "n": 4609
+      },
+      {
+        "bin": 9,
+        "mean_pred": 0.2863543603160079,
+        "observed": 0.29225428509438056,
+        "n": 4609
+      }
+    ],
+    "lightgbm": [
+      {
+        "bin": 0,
+        "mean_pred": 0.00918891468939226,
+        "observed": 0.008027771750922109,
+        "n": 4609
+      },
+      {
+        "bin": 1,
+        "mean_pred": 0.016173372710955577,
+        "observed": 0.014753742677370363,
+        "n": 4609
+      },
+      {
+        "bin": 2,
+        "mean_pred": 0.022868883612937787,
+        "observed": 0.022998481232371446,
+        "n": 4609
+      },
+      {
+        "bin": 3,
+        "mean_pred": 0.03046554961492979,
+        "observed": 0.026903883705793014,
+        "n": 4609
+      },
+      {
+        "bin": 4,
+        "mean_pred": 0.039784868290218114,
+        "observed": 0.04165762638316338,
+        "n": 4609
+      },
+      {
+        "bin": 5,
+        "mean_pred": 0.05238161573938123,
+        "observed": 0.05662833586461272,
+        "n": 4609
+      },
+      {
+        "bin": 6,
+        "mean_pred": 0.0707639159077033,
+        "observed": 0.0783250162725103,
+        "n": 4609
+      },
+      {
+        "bin": 7,
+        "mean_pred": 0.09863884923309624,
+        "observed": 0.10240833152527663,
+        "n": 4609
+      },
+      {
+        "bin": 8,
+        "mean_pred": 0.1500838365804082,
+        "observed": 0.15274463007159905,
+        "n": 4609
+      },
+      {
+        "bin": 9,
+        "mean_pred": 0.30647020999527186,
+        "observed": 0.3083098285962248,
+        "n": 4609
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segment": "income_band",
+      "level": "Q1 low",
+      "n": 9082,
+      "default_rate": 0.0793,
+      "mean_pred": 0.0832,
+      "roc_auc": 0.7855,
+      "ks": 0.4386,
+      "approval_rate": 0.7907,
+      "recall_at_approval": 0.5681,
+      "bad_rate_approved": 0.0433
+    },
+    {
+      "segment": "income_band",
+      "level": "Q2",
+      "n": 8040,
+      "default_rate": 0.093,
+      "mean_pred": 0.0852,
+      "roc_auc": 0.7921,
+      "ks": 0.442,
+      "approval_rate": 0.7836,
+      "recall_at_approval": 0.5949,
+      "bad_rate_approved": 0.0481
+    },
+    {
+      "segment": "income_band",
+      "level": "Q3",
+      "n": 10304,
+      "default_rate": 0.0875,
+      "mean_pred": 0.0844,
+      "roc_auc": 0.7814,
+      "ks": 0.4165,
+      "approval_rate": 0.7825,
+      "recall_at_approval": 0.5698,
+      "bad_rate_approved": 0.0481
+    },
+    {
+      "segment": "income_band",
+      "level": "Q4",
+      "n": 8364,
+      "default_rate": 0.0831,
+      "mean_pred": 0.0809,
+      "roc_auc": 0.794,
+      "ks": 0.4568,
+      "approval_rate": 0.7958,
+      "recall_at_approval": 0.5885,
+      "bad_rate_approved": 0.043
+    },
+    {
+      "segment": "income_band",
+      "level": "Q5 high",
+      "n": 10300,
+      "default_rate": 0.0661,
+      "mean_pred": 0.0667,
+      "roc_auc": 0.7924,
+      "ks": 0.4489,
+      "approval_rate": 0.843,
+      "recall_at_approval": 0.5095,
+      "bad_rate_approved": 0.0385
+    },
+    {
+      "segment": "contract_type",
+      "level": "Cash loans",
+      "n": 41637,
+      "default_rate": 0.0844,
+      "mean_pred": 0.0822,
+      "roc_auc": 0.7902,
+      "ks": 0.4363,
+      "approval_rate": 0.7912,
+      "recall_at_approval": 0.5812,
+      "bad_rate_approved": 0.0447
+    },
+    {
+      "segment": "contract_type",
+      "level": "Revolving loans",
+      "n": 4453,
+      "default_rate": 0.0519,
+      "mean_pred": 0.0558,
+      "roc_auc": 0.7663,
+      "ks": 0.435,
+      "approval_rate": 0.885,
+      "recall_at_approval": 0.3506,
+      "bad_rate_approved": 0.0381
+    },
+    {
+      "segment": "region_rating_client",
+      "level": "1",
+      "n": 4848,
+      "default_rate": 0.0456,
+      "mean_pred": 0.0491,
+      "roc_auc": 0.7942,
+      "ks": 0.472,
+      "approval_rate": 0.9103,
+      "recall_at_approval": 0.3801,
+      "bad_rate_approved": 0.031
+    },
+    {
+      "segment": "region_rating_client",
+      "level": "2",
+      "n": 33994,
+      "default_rate": 0.0809,
+      "mean_pred": 0.0778,
+      "roc_auc": 0.7858,
+      "ks": 0.4302,
+      "approval_rate": 0.8067,
+      "recall_at_approval": 0.5509,
+      "bad_rate_approved": 0.045
+    },
+    {
+      "segment": "region_rating_client",
+      "level": "3",
+      "n": 7248,
+      "default_rate": 0.1069,
+      "mean_pred": 0.109,
+      "roc_auc": 0.7816,
+      "ks": 0.422,
+      "approval_rate": 0.6965,
+      "recall_at_approval": 0.6774,
+      "bad_rate_approved": 0.0495
+    }
+  ],
+  "shap": {
+    "global_top20": {
+      "ext_source_mean": 0.36346,
+      "annuity_credit_ratio": 0.1262,
+      "credit_goods_ratio": 0.10629,
+      "pos_remaining_instalments": 0.10571,
+      "organization_type": 0.09642,
+      "inst_count": 0.09458,
+      "ext_source_1": 0.08636,
+      "ext_source_2": 0.08507,
+      "prev_app_credit_ratio_mean": 0.08293,
+      "prev_term_mean": 0.07873,
+      "occupation_type": 0.0782,
+      "prev_approved_credit_mean": 0.07655,
+      "ext_source_3": 0.07542,
+      "education_type": 0.07398,
+      "annuity_income_ratio": 0.07345,
+      "age_years": 0.06732,
+      "bureau_debt_utilisation": 0.06695,
+      "amt_credit": 0.0661,
+      "ext_source_min": 0.06424,
+      "employed_years": 0.06326
+    },
+    "applicants": {
+      "high_risk": {
+        "row_index": 26467,
+        "pd": 0.8085219918673983,
+        "decision": "decline",
+        "base_log_odds": -2.9554055981719407,
+        "top_factors": [
+          {
+            "feature": "ext_source_mean",
+            "value": "0.17073204025068545",
+            "shap": 0.8085,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "ext_source_2",
+            "value": "0.0005576540861324317",
+            "shap": 0.3904,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "inst_dpd_mean_12m",
+            "value": "9.0",
+            "shap": 0.3587,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "prev_refused_rate",
+            "value": "0.8235294117647058",
+            "shap": 0.2358,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "ext_source_min",
+            "value": "0.0005576540861324317",
+            "shap": 0.2195,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "inst_dpd_max",
+            "value": "52.0",
+            "shap": 0.2101,
+            "direction": "raises risk"
+          }
+        ]
+      },
+      "borderline": {
+        "row_index": 32774,
+        "pd": 0.11834883213364916,
+        "decision": "approve",
+        "base_log_odds": -2.9554055981719407,
+        "top_factors": [
+          {
+            "feature": "ext_source_mean",
+            "value": "0.35422191128568975",
+            "shap": 0.487,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "region_rating_client",
+            "value": "3.0",
+            "shap": 0.1518,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "prev_app_credit_ratio_mean",
+            "value": "1.1242014726939054",
+            "shap": -0.1414,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "annuity_credit_ratio",
+            "value": "0.039788165892027175",
+            "shap": -0.1253,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "organization_type",
+            "value": "Business Entity Type 3",
+            "shap": 0.1196,
+            "direction": "raises risk"
+          },
+          {
+            "feature": "inst_count",
+            "value": "12.0",
+            "shap": 0.1166,
+            "direction": "raises risk"
+          }
+        ]
+      },
+      "low_risk": {
+        "row_index": 21906,
+        "pd": 0.0012652874764312028,
+        "decision": "approve",
+        "base_log_odds": -2.9554055981719407,
+        "top_factors": [
+          {
+            "feature": "ext_source_mean",
+            "value": "0.7644520962485589",
+            "shap": -0.6824,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "ext_source_2",
+            "value": "0.7895671647481904",
+            "shap": -0.3405,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "bureau_credit_sum_mean",
+            "value": "10063680.0",
+            "shap": -0.2758,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "annuity_credit_ratio",
+            "value": "0.1",
+            "shap": -0.2391,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "ext_source_1",
+            "value": "0.7393370277489274",
+            "shap": -0.2113,
+            "direction": "lowers risk"
+          },
+          {
+            "feature": "document_count",
+            "value": "0.0",
+            "shap": -0.1768,
+            "direction": "lowers risk"
+          }
+        ]
+      }
+    }
+  }
+}

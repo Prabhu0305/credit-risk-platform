@@ -3,6 +3,8 @@
     python -m crp.pipeline validate      # ingest raw CSV -> parquet, validate, dataset cards
     python -m crp.pipeline features      # SQL/PySpark features -> data/features/v<version>/
     python -m crp.pipeline leakage       # split hygiene, target-proxy and point-in-time checks
+    python -m crp.pipeline train         # logreg + LightGBM -> MLflow, register champion
+    python -m crp.pipeline evaluate      # test metrics, segments, calibration, SHAP
 """
 from __future__ import annotations
 
@@ -34,7 +36,18 @@ def stage_leakage(cfg):
     run_leakage_checks(cfg)
 
 
-STAGES = {"validate": stage_validate, "features": stage_features, "leakage": stage_leakage}
+def stage_train(cfg):
+    from crp.models.train import train_all
+    train_all(cfg)
+
+
+def stage_evaluate(cfg):
+    from crp.models.evaluate import evaluate
+    evaluate(cfg)
+
+
+STAGES = {"validate": stage_validate, "features": stage_features, "leakage": stage_leakage,
+          "train": stage_train, "evaluate": stage_evaluate}
 
 
 def main(argv=None) -> int:
