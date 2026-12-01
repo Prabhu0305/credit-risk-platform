@@ -49,7 +49,7 @@
       "min": "Active",
       "max": "XNA",
       "approx_unique": 9,
-      "mean": NaN
+      "mean": null
     },
     "SK_DPD": {
       "type": "BIGINT",

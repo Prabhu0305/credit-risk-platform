@@ -18,6 +18,6 @@
       "pca_baseline": 0.6412
     }
   },
-  "embed_plus_search_ms_per_applicant": 0.502,
+  "embed_plus_search_ms_per_applicant": 0.15,
   "best_val_mse": 0.22605574131011963
 }

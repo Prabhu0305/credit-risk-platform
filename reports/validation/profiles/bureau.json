@@ -25,7 +25,7 @@
       "min": "Active",
       "max": "Sold",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "CREDIT_CURRENCY": {
       "type": "VARCHAR",
@@ -33,7 +33,7 @@
       "min": "currency 1",
       "max": "currency 4",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "DAYS_CREDIT": {
       "type": "BIGINT",
@@ -73,7 +73,7 @@
       "min": "0.0",
       "max": "115987185.0",
       "approx_unique": 67833,
-      "mean": "3825.4176612731003"
+      "mean": "3825.417661273103"
     },
     "CNT_CREDIT_PROLONG": {
       "type": "BIGINT",
@@ -89,7 +89,7 @@
       "min": "0.0",
       "max": "585000000.0",
       "approx_unique": 241096,
-      "mean": "354994.5919176721"
+      "mean": "354994.59191767214"
     },
     "AMT_CREDIT_SUM_DEBT": {
       "type": "DOUBLE",
@@ -113,7 +113,7 @@
       "min": "0.0",
       "max": "3756681.0",
       "approx_unique": 1606,
-      "mean": "37.91275774165884"
+      "mean": "37.912757741658844"
     },
     "CREDIT_TYPE": {
       "type": "VARCHAR",
@@ -121,7 +121,7 @@
       "min": "Another type of loan",
       "max": "Unknown type of loan",
       "approx_unique": 15,
-      "mean": NaN
+      "mean": null
     },
     "DAYS_CREDIT_UPDATE": {
       "type": "BIGINT",

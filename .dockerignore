@@ -1,0 +1,14 @@
+.git
+.venv
+tools
+data
+models
+mlruns
+mlartifacts
+mlflow.db
+kaggle.json
+.env
+**/__pycache__
+.pytest_cache
+.ruff_cache
+reports

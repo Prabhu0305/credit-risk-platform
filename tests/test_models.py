@@ -78,3 +78,15 @@ def test_train_register_and_reload_champion(synth_cfg):
     row = pd.DataFrame([{"ext_source_3": 0.5, "contract_type": "Cash loans"}])
     pd_ = pipe.predict_proba(prepare_X(row, feats, cats))[:, 1]   # sparse payload still scores
     assert 0 <= pd_[0] <= 1 and uri.endswith("@champion")
+
+
+def test_identical_retrain_is_registered_but_not_promoted(synth_cfg):
+    from crp.models.train import train_all
+
+    cfg = copy.deepcopy(synth_cfg)
+    cfg["model"]["lightgbm"].update(n_estimators=60, early_stopping_rounds=20)
+    first = train_all(cfg)
+    second = train_all(cfg)                     # same data + seed -> same val AUC -> no promotion
+    assert second["registered_version"] == first["registered_version"] + 1
+    assert second["promoted"] is False
+    assert second["champion_version"] == first["champion_version"]

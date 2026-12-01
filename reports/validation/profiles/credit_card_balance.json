@@ -33,7 +33,7 @@
       "min": "-420250.185",
       "max": "1505902.185",
       "approx_unique": 1316898,
-      "mean": "58300.15526185746"
+      "mean": "58300.15526185755"
     },
     "AMT_CREDIT_LIMIT_ACTUAL": {
       "type": "BIGINT",
@@ -49,7 +49,7 @@
       "min": "-6827.31",
       "max": "2115000.0",
       "approx_unique": 2264,
-      "mean": "5961.324822059306"
+      "mean": "5961.324822059308"
     },
     "AMT_DRAWINGS_CURRENT": {
       "type": "DOUBLE",
@@ -57,7 +57,7 @@
       "min": "-6211.62",
       "max": "2287098.315",
       "approx_unique": 189469,
-      "mean": "7433.388179202621"
+      "mean": "7433.388179202615"
     },
     "AMT_DRAWINGS_OTHER_CURRENT": {
       "type": "DOUBLE",
@@ -73,7 +73,7 @@
       "min": "0.0",
       "max": "2239274.16",
       "approx_unique": 167952,
-      "mean": "2968.8048476830227"
+      "mean": "2968.8048476830195"
     },
     "AMT_INST_MIN_REGULARITY": {
       "type": "DOUBLE",
@@ -81,7 +81,7 @@
       "min": "0.0",
       "max": "202882.005",
       "approx_unique": 325812,
-      "mean": "3540.204128515203"
+      "mean": "3540.2041285151977"
     },
     "AMT_PAYMENT_CURRENT": {
       "type": "DOUBLE",
@@ -89,7 +89,7 @@
       "min": "0.0",
       "max": "4289207.445",
       "approx_unique": 159688,
-      "mean": "10280.537702000318"
+      "mean": "10280.537702000312"
     },
     "AMT_PAYMENT_TOTAL_CURRENT": {
       "type": "DOUBLE",
@@ -97,7 +97,7 @@
       "min": "0.0",
       "max": "4278315.69",
       "approx_unique": 190138,
-      "mean": "7588.856739464158"
+      "mean": "7588.856739464162"
     },
     "AMT_RECEIVABLE_PRINCIPAL": {
       "type": "DOUBLE",
@@ -105,7 +105,7 @@
       "min": "-423305.82",
       "max": "1472316.795",
       "approx_unique": 1195651,
-      "mean": "55965.87690549742"
+      "mean": "55965.87690549737"
     },
     "AMT_RECIVABLE": {
       "type": "DOUBLE",
@@ -113,7 +113,7 @@
       "min": "-420250.185",
       "max": "1493338.185",
       "approx_unique": 1389886,
-      "mean": "58088.81117667354"
+      "mean": "58088.81117667361"
     },
     "AMT_TOTAL_RECEIVABLE": {
       "type": "DOUBLE",
@@ -121,7 +121,7 @@
       "min": "-420250.185",
       "max": "1493338.185",
       "approx_unique": 1386931,
-      "mean": "58098.2854887372"
+      "mean": "58098.28548873729"
     },
     "CNT_DRAWINGS_ATM_CURRENT": {
       "type": "DOUBLE",
@@ -169,7 +169,7 @@
       "min": "Active",
       "max": "Signed",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "SK_DPD": {
       "type": "BIGINT",

@@ -57,6 +57,7 @@ leakage:
 model:
   target: TARGET
   approval_rate: 0.80            # business setting: approve the 80% lowest-risk applicants
+  promotion_min_delta: 0.0       # challenger must beat the champion val ROC-AUC by more than this
   excluded_features: [CODE_GENDER, NAME_FAMILY_STATUS]   # protected / sensitive, never used
   logreg:
     C: 0.1

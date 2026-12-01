@@ -25,7 +25,7 @@
       "min": "Cash loans",
       "max": "XNA",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "AMT_ANNUITY": {
       "type": "DOUBLE",
@@ -33,7 +33,7 @@
       "min": "0.0",
       "max": "418058.145",
       "approx_unique": 353358,
-      "mean": "15955.120659452157"
+      "mean": "15955.12065945215"
     },
     "AMT_APPLICATION": {
       "type": "DOUBLE",
@@ -57,7 +57,7 @@
       "min": "-0.9",
       "max": "3060045.0",
       "approx_unique": 28705,
-      "mean": "6697.402138796699"
+      "mean": "6697.402138796697"
     },
     "AMT_GOODS_PRICE": {
       "type": "DOUBLE",
@@ -73,7 +73,7 @@
       "min": "FRIDAY",
       "max": "WEDNESDAY",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "HOUR_APPR_PROCESS_START": {
       "type": "BIGINT",
@@ -89,7 +89,7 @@
       "min": "N",
       "max": "Y",
       "approx_unique": 2,
-      "mean": NaN
+      "mean": null
     },
     "NFLAG_LAST_APPL_IN_DAY": {
       "type": "BIGINT",
@@ -105,7 +105,7 @@
       "min": "-1.4978763414307847e-05",
       "max": "1.0",
       "approx_unique": 198008,
-      "mean": "0.07963681542840424"
+      "mean": "0.07963681542840426"
     },
     "RATE_INTEREST_PRIMARY": {
       "type": "DOUBLE",
@@ -113,7 +113,7 @@
       "min": "0.03478125354187918",
       "max": "1.0",
       "approx_unique": 145,
-      "mean": "0.18835688954982127"
+      "mean": "0.18835688954982124"
     },
     "RATE_INTEREST_PRIVILEGED": {
       "type": "DOUBLE",
@@ -129,7 +129,7 @@
       "min": "Building a house or an annex",
       "max": "XNA",
       "approx_unique": 25,
-      "mean": NaN
+      "mean": null
     },
     "NAME_CONTRACT_STATUS": {
       "type": "VARCHAR",
@@ -137,7 +137,7 @@
       "min": "Approved",
       "max": "Unused offer",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "DAYS_DECISION": {
       "type": "BIGINT",
@@ -153,7 +153,7 @@
       "min": "Cash through the bank",
       "max": "XNA",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "CODE_REJECT_REASON": {
       "type": "VARCHAR",
@@ -161,7 +161,7 @@
       "min": "CLIENT",
       "max": "XNA",
       "approx_unique": 9,
-      "mean": NaN
+      "mean": null
     },
     "NAME_TYPE_SUITE": {
       "type": "VARCHAR",
@@ -169,7 +169,7 @@
       "min": "Children",
       "max": "Unaccompanied",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "NAME_CLIENT_TYPE": {
       "type": "VARCHAR",
@@ -177,7 +177,7 @@
       "min": "New",
       "max": "XNA",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "NAME_GOODS_CATEGORY": {
       "type": "VARCHAR",
@@ -185,7 +185,7 @@
       "min": "Additional Service",
       "max": "XNA",
       "approx_unique": 27,
-      "mean": NaN
+      "mean": null
     },
     "NAME_PORTFOLIO": {
       "type": "VARCHAR",
@@ -193,7 +193,7 @@
       "min": "Cards",
       "max": "XNA",
       "approx_unique": 5,
-      "mean": NaN
+      "mean": null
     },
     "NAME_PRODUCT_TYPE": {
       "type": "VARCHAR",
@@ -201,7 +201,7 @@
       "min": "XNA",
       "max": "x-sell",
       "approx_unique": 3,
-      "mean": NaN
+      "mean": null
     },
     "CHANNEL_TYPE": {
       "type": "VARCHAR",
@@ -209,7 +209,7 @@
       "min": "AP+ (Cash loan)",
       "max": "Stone",
       "approx_unique": 8,
-      "mean": NaN
+      "mean": null
     },
     "SELLERPLACE_AREA": {
       "type": "BIGINT",
@@ -225,7 +225,7 @@
       "min": "Auto technology",
       "max": "XNA",
       "approx_unique": 11,
-      "mean": NaN
+      "mean": null
     },
     "CNT_PAYMENT": {
       "type": "DOUBLE",
@@ -241,7 +241,7 @@
       "min": "XNA",
       "max": "middle",
       "approx_unique": 5,
-      "mean": NaN
+      "mean": null
     },
     "PRODUCT_COMBINATION": {
       "type": "VARCHAR",
@@ -249,7 +249,7 @@
       "min": "Card Street",
       "max": "POS others without interest",
       "approx_unique": 17,
-      "mean": NaN
+      "mean": null
     },
     "DAYS_FIRST_DRAWING": {
       "type": "DOUBLE",

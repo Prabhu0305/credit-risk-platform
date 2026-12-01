@@ -1,7 +1,7 @@
 {
   "logreg": {
-    "run_id": "9c71674eee414b0ab9817dbbe778b296",
-    "model_uri": "models:/m-10d7459c7ed941589d958ae3ac0fc58f",
+    "run_id": "594fa8f4fa4b44a190fe58bc6e8c697e",
+    "model_uri": "models:/m-0efb7ab73e874a85a7b91183a7294e9f",
     "val": {
       "roc_auc": 0.7636606968901745,
       "gini": 0.5273213937803489,
@@ -27,11 +27,11 @@
       "base_rate": 0.08127576480798437
     },
     "approval_threshold": 0.12087042404344532,
-    "fit_seconds": 11.6
+    "fit_seconds": 7.7
   },
   "lightgbm": {
-    "run_id": "6985a0e991764f1aabdd66cb322e22e2",
-    "model_uri": "models:/m-7c0bf4fb7d1a4b7f8f4255d39b0eb25b",
+    "run_id": "794bbad045d6414899f2c0a6b2440fa3",
+    "model_uri": "models:/m-dffdae725f2e46c1bb78c03b80cabbe9",
     "val": {
       "roc_auc": 0.7801960173142996,
       "gini": 0.5603920346285991,
@@ -57,9 +57,11 @@
       "base_rate": 0.08127576480798437
     },
     "approval_threshold": 0.11835027813057392,
-    "fit_seconds": 21.3,
+    "fit_seconds": 17.9,
     "best_iteration": 987
   },
   "champion": "lightgbm",
-  "registered_version": 3
+  "registered_version": 5,
+  "promoted": false,
+  "champion_version": 4
 }

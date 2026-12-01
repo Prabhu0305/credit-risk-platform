@@ -25,7 +25,7 @@
       "min": "0",
       "max": "X",
       "approx_unique": 8,
-      "mean": NaN
+      "mean": null
     }
   }
 }

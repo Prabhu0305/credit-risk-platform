@@ -1,7 +1,7 @@
 {
   "champion": "lightgbm",
   "model_uri": "models:/credit-risk-default@champion",
-  "registered_version": 3,
+  "registered_version": 4,
   "approval_threshold": 0.11835027813057392,
   "test": {
     "logreg": {

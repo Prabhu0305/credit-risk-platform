@@ -17,7 +17,7 @@
       "min": "Cash loans",
       "max": "Revolving loans",
       "approx_unique": 2,
-      "mean": NaN
+      "mean": null
     },
     "CODE_GENDER": {
       "type": "VARCHAR",
@@ -25,7 +25,7 @@
       "min": "F",
       "max": "M",
       "approx_unique": 2,
-      "mean": NaN
+      "mean": null
     },
     "FLAG_OWN_CAR": {
       "type": "VARCHAR",
@@ -33,7 +33,7 @@
       "min": "N",
       "max": "Y",
       "approx_unique": 2,
-      "mean": NaN
+      "mean": null
     },
     "FLAG_OWN_REALTY": {
       "type": "VARCHAR",
@@ -41,7 +41,7 @@
       "min": "N",
       "max": "Y",
       "approx_unique": 2,
-      "mean": NaN
+      "mean": null
     },
     "CNT_CHILDREN": {
       "type": "BIGINT",
@@ -89,7 +89,7 @@
       "min": "Children",
       "max": "Unaccompanied",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "NAME_INCOME_TYPE": {
       "type": "VARCHAR",
@@ -97,7 +97,7 @@
       "min": "Businessman",
       "max": "Working",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "NAME_EDUCATION_TYPE": {
       "type": "VARCHAR",
@@ -105,7 +105,7 @@
       "min": "Academic degree",
       "max": "Secondary / secondary special",
       "approx_unique": 5,
-      "mean": NaN
+      "mean": null
     },
     "NAME_FAMILY_STATUS": {
       "type": "VARCHAR",
@@ -113,7 +113,7 @@
       "min": "Civil marriage",
       "max": "Widow",
       "approx_unique": 5,
-      "mean": NaN
+      "mean": null
     },
     "NAME_HOUSING_TYPE": {
       "type": "VARCHAR",
@@ -121,7 +121,7 @@
       "min": "Co-op apartment",
       "max": "With parents",
       "approx_unique": 6,
-      "mean": NaN
+      "mean": null
     },
     "REGION_POPULATION_RELATIVE": {
       "type": "DOUBLE",
@@ -225,7 +225,7 @@
       "min": "Accountants",
       "max": "Waiters/barmen staff",
       "approx_unique": 18,
-      "mean": NaN
+      "mean": null
     },
     "CNT_FAM_MEMBERS": {
       "type": "DOUBLE",
@@ -257,7 +257,7 @@
       "min": "FRIDAY",
       "max": "WEDNESDAY",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "HOUR_APPR_PROCESS_START": {
       "type": "BIGINT",
@@ -321,7 +321,7 @@
       "min": "Advertising",
       "max": "XNA",
       "approx_unique": 58,
-      "mean": NaN
+      "mean": null
     },
     "EXT_SOURCE_1": {
       "type": "DOUBLE",
@@ -689,7 +689,7 @@
       "min": "not specified",
       "max": "reg oper spec account",
       "approx_unique": 4,
-      "mean": NaN
+      "mean": null
     },
     "HOUSETYPE_MODE": {
       "type": "VARCHAR",
@@ -697,7 +697,7 @@
       "min": "block of flats",
       "max": "terraced house",
       "approx_unique": 3,
-      "mean": NaN
+      "mean": null
     },
     "TOTALAREA_MODE": {
       "type": "DOUBLE",
@@ -713,7 +713,7 @@
       "min": "Block",
       "max": "Wooden",
       "approx_unique": 7,
-      "mean": NaN
+      "mean": null
     },
     "EMERGENCYSTATE_MODE": {
       "type": "BOOLEAN",
@@ -721,7 +721,7 @@
       "min": "false",
       "max": "true",
       "approx_unique": 2,
-      "mean": NaN
+      "mean": null
     },
     "OBS_30_CNT_SOCIAL_CIRCLE": {
       "type": "DOUBLE",
