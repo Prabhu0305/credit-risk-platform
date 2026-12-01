@@ -82,7 +82,7 @@ embeddings:
   version: "1.0.0"
   dim: 16
   hidden: [64, 32]
-  epochs: 15
+  epochs: 40
   batch_size: 1024
   lr: 0.001
   k_neighbours: 10

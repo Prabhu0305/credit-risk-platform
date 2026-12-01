@@ -5,6 +5,7 @@
     python -m crp.pipeline leakage       # split hygiene, target-proxy and point-in-time checks
     python -m crp.pipeline train         # logreg + LightGBM -> MLflow, register champion
     python -m crp.pipeline evaluate      # test metrics, segments, calibration, SHAP
+    python -m crp.pipeline embed         # autoencoder embeddings + FAISS similar-applicant eval
 """
 from __future__ import annotations
 
@@ -46,8 +47,15 @@ def stage_evaluate(cfg):
     evaluate(cfg)
 
 
+def stage_embed(cfg):
+    from crp.embeddings.autoencoder import train_embeddings
+    from crp.embeddings.similar import evaluate_embeddings
+    train_embeddings(cfg)
+    evaluate_embeddings(cfg)
+
+
 STAGES = {"validate": stage_validate, "features": stage_features, "leakage": stage_leakage,
-          "train": stage_train, "evaluate": stage_evaluate}
+          "train": stage_train, "evaluate": stage_evaluate, "embed": stage_embed}
 
 
 def main(argv=None) -> int:

@@ -1,0 +1,23 @@
+{
+  "embedding_version": "1.0.0",
+  "dim": 16,
+  "index": "faiss.IndexFlatIP (cosine)",
+  "index_size": 214919,
+  "k": 10,
+  "knn_default_rate_auc_test": {
+    "autoencoder": 0.612,
+    "pca_baseline": 0.5975
+  },
+  "knn_default_rate_auc_test_by_k": {
+    "10": {
+      "autoencoder": 0.612,
+      "pca_baseline": 0.5975
+    },
+    "50": {
+      "autoencoder": 0.6696,
+      "pca_baseline": 0.6412
+    }
+  },
+  "embed_plus_search_ms_per_applicant": 0.1479,
+  "best_val_mse": 0.22605574131011963
+}
