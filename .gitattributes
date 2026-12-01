@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.png binary
 *.parquet binary
+reports/** linguist-generated=true
+docs/** linguist-documentation=true
