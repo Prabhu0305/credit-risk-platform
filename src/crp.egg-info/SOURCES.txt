@@ -1,0 +1,12 @@
+pyproject.toml
+src/crp/__init__.py
+src/crp/config.py
+src/crp.egg-info/PKG-INFO
+src/crp.egg-info/SOURCES.txt
+src/crp.egg-info/dependency_links.txt
+src/crp.egg-info/top_level.txt
+src/crp/data/__init__.py
+src/crp/data/ingest.py
+src/crp/validation/__init__.py
+src/crp/validation/run.py
+src/crp/validation/schemas.py

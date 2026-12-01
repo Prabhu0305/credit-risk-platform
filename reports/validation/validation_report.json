@@ -1,0 +1,183 @@
+{
+  "tables": {
+    "application_train": {
+      "rows": 307511,
+      "columns": 122,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "application_test": {
+      "rows": 48744,
+      "columns": 121,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "bureau": {
+      "rows": 1716428,
+      "columns": 17,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "bureau_balance": {
+      "rows": 27299925,
+      "columns": 3,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "previous_application": {
+      "rows": 1670214,
+      "columns": 37,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "installments_payments": {
+      "rows": 13605401,
+      "columns": 8,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "credit_card_balance": {
+      "rows": 3840312,
+      "columns": 23,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "pos_cash_balance": {
+      "rows": 10001358,
+      "columns": 8,
+      "duplicate_rows": 0,
+      "schema": {
+        "passed": true,
+        "failures": []
+      }
+    }
+  },
+  "foreign_keys": [
+    {
+      "child": "bureau",
+      "key": "SK_ID_CURR",
+      "parents": [
+        "application_train",
+        "application_test"
+      ],
+      "distinct_keys": 305811,
+      "orphan_rate": 0.0,
+      "limit": 0.0,
+      "passed": true
+    },
+    {
+      "child": "bureau_balance",
+      "key": "SK_ID_BUREAU",
+      "parents": [
+        "bureau"
+      ],
+      "distinct_keys": 817395,
+      "orphan_rate": 0.05266,
+      "limit": 0.1,
+      "passed": true
+    },
+    {
+      "child": "previous_application",
+      "key": "SK_ID_CURR",
+      "parents": [
+        "application_train",
+        "application_test"
+      ],
+      "distinct_keys": 338857,
+      "orphan_rate": 0.0,
+      "limit": 0.0,
+      "passed": true
+    },
+    {
+      "child": "installments_payments",
+      "key": "SK_ID_CURR",
+      "parents": [
+        "application_train",
+        "application_test"
+      ],
+      "distinct_keys": 339587,
+      "orphan_rate": 0.0,
+      "limit": 0.0,
+      "passed": true
+    },
+    {
+      "child": "installments_payments",
+      "key": "SK_ID_PREV",
+      "parents": [
+        "previous_application"
+      ],
+      "distinct_keys": 997752,
+      "orphan_rate": 0.03893,
+      "limit": 0.15,
+      "passed": true
+    },
+    {
+      "child": "credit_card_balance",
+      "key": "SK_ID_CURR",
+      "parents": [
+        "application_train",
+        "application_test"
+      ],
+      "distinct_keys": 103558,
+      "orphan_rate": 0.0,
+      "limit": 0.0,
+      "passed": true
+    },
+    {
+      "child": "credit_card_balance",
+      "key": "SK_ID_PREV",
+      "parents": [
+        "previous_application"
+      ],
+      "distinct_keys": 104307,
+      "orphan_rate": 0.10902,
+      "limit": 0.15,
+      "passed": true
+    },
+    {
+      "child": "pos_cash_balance",
+      "key": "SK_ID_CURR",
+      "parents": [
+        "application_train",
+        "application_test"
+      ],
+      "distinct_keys": 337252,
+      "orphan_rate": 0.0,
+      "limit": 0.0,
+      "passed": true
+    },
+    {
+      "child": "pos_cash_balance",
+      "key": "SK_ID_PREV",
+      "parents": [
+        "previous_application"
+      ],
+      "distinct_keys": 936325,
+      "orphan_rate": 0.03997,
+      "limit": 0.15,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

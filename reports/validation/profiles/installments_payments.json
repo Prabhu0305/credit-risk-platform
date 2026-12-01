@@ -1,0 +1,71 @@
+{
+  "rows": 13605401,
+  "n_columns": 8,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_PREV": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1000001",
+      "max": "2843499",
+      "approx_unique": 1006877,
+      "mean": "1903364.9695492988"
+    },
+    "SK_ID_CURR": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "100001",
+      "max": "456255",
+      "approx_unique": 338013,
+      "mean": "278444.88173821557"
+    },
+    "NUM_INSTALMENT_VERSION": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "178.0",
+      "approx_unique": 65,
+      "mean": "0.8566373016127933"
+    },
+    "NUM_INSTALMENT_NUMBER": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1",
+      "max": "277",
+      "approx_unique": 276,
+      "mean": "18.87089583026623"
+    },
+    "DAYS_INSTALMENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-2922.0",
+      "max": "-1.0",
+      "approx_unique": 2861,
+      "mean": "-1042.2699916011295"
+    },
+    "DAYS_ENTRY_PAYMENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.02,
+      "min": "-4921.0",
+      "max": "-1.0",
+      "approx_unique": 2938,
+      "mean": "-1051.1136840621016"
+    },
+    "AMT_INSTALMENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "3771487.845",
+      "approx_unique": 912772,
+      "mean": "17050.90698897038"
+    },
+    "AMT_PAYMENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.02,
+      "min": "0.0",
+      "max": "3771487.845",
+      "approx_unique": 957892,
+      "mean": "17238.22324958699"
+    }
+  }
+}

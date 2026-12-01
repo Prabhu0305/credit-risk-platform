@@ -1,0 +1,983 @@
+{
+  "rows": 307511,
+  "n_columns": 122,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_CURR": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "100002",
+      "max": "456255",
+      "approx_unique": 310771,
+      "mean": "278180.51857657125"
+    },
+    "TARGET": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.08072881945686496"
+    },
+    "NAME_CONTRACT_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Cash loans",
+      "max": "Revolving loans",
+      "approx_unique": 2,
+      "mean": NaN
+    },
+    "CODE_GENDER": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "F",
+      "max": "XNA",
+      "approx_unique": 3,
+      "mean": NaN
+    },
+    "FLAG_OWN_CAR": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "N",
+      "max": "Y",
+      "approx_unique": 2,
+      "mean": NaN
+    },
+    "FLAG_OWN_REALTY": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "N",
+      "max": "Y",
+      "approx_unique": 2,
+      "mean": NaN
+    },
+    "CNT_CHILDREN": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "19",
+      "approx_unique": 15,
+      "mean": "0.4170517477423572"
+    },
+    "AMT_INCOME_TOTAL": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "25650.0",
+      "max": "117000000.0",
+      "approx_unique": 2548,
+      "mean": "168797.9192969845"
+    },
+    "AMT_CREDIT": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "45000.0",
+      "max": "4050000.0",
+      "approx_unique": 5539,
+      "mean": "599025.9997057016"
+    },
+    "AMT_ANNUITY": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "1615.5",
+      "max": "258025.5",
+      "approx_unique": 13382,
+      "mean": "27108.573909183444"
+    },
+    "AMT_GOODS_PRICE": {
+      "type": "DOUBLE",
+      "null_pct": 0.09,
+      "min": "40500.0",
+      "max": "4050000.0",
+      "approx_unique": 994,
+      "mean": "538396.2074288895"
+    },
+    "NAME_TYPE_SUITE": {
+      "type": "VARCHAR",
+      "null_pct": 0.42,
+      "min": "Children",
+      "max": "Unaccompanied",
+      "approx_unique": 7,
+      "mean": NaN
+    },
+    "NAME_INCOME_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Businessman",
+      "max": "Working",
+      "approx_unique": 8,
+      "mean": NaN
+    },
+    "NAME_EDUCATION_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Academic degree",
+      "max": "Secondary / secondary special",
+      "approx_unique": 5,
+      "mean": NaN
+    },
+    "NAME_FAMILY_STATUS": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Civil marriage",
+      "max": "Widow",
+      "approx_unique": 6,
+      "mean": NaN
+    },
+    "NAME_HOUSING_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Co-op apartment",
+      "max": "With parents",
+      "approx_unique": 6,
+      "mean": NaN
+    },
+    "REGION_POPULATION_RELATIVE": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.00029",
+      "max": "0.072508",
+      "approx_unique": 84,
+      "mean": "0.02086811205778262"
+    },
+    "DAYS_BIRTH": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-25229",
+      "max": "-7489",
+      "approx_unique": 17814,
+      "mean": "-16036.995066843137"
+    },
+    "DAYS_EMPLOYED": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-17912",
+      "max": "365243",
+      "approx_unique": 12855,
+      "mean": "63815.04590404896"
+    },
+    "DAYS_REGISTRATION": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-24672.0",
+      "max": "0.0",
+      "approx_unique": 14481,
+      "mean": "-4986.120327538419"
+    },
+    "DAYS_ID_PUBLISH": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-7197",
+      "max": "0",
+      "approx_unique": 6194,
+      "mean": "-2994.2023732484367"
+    },
+    "OWN_CAR_AGE": {
+      "type": "DOUBLE",
+      "null_pct": 65.99,
+      "min": "0.0",
+      "max": "91.0",
+      "approx_unique": 62,
+      "mean": "12.061090818687727"
+    },
+    "FLAG_MOBIL": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.9999967480838083"
+    },
+    "FLAG_EMP_PHONE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.8198893698111612"
+    },
+    "FLAG_WORK_PHONE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.1993684778755882"
+    },
+    "FLAG_CONT_MOBILE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.9981334001060125"
+    },
+    "FLAG_PHONE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.28106636835755466"
+    },
+    "FLAG_EMAIL": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0567199222141647"
+    },
+    "OCCUPATION_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 31.35,
+      "min": "Accountants",
+      "max": "Waiters/barmen staff",
+      "approx_unique": 18,
+      "mean": NaN
+    },
+    "CNT_FAM_MEMBERS": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "1.0",
+      "max": "20.0",
+      "approx_unique": 16,
+      "mean": "2.152665450442101"
+    },
+    "REGION_RATING_CLIENT": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1",
+      "max": "3",
+      "approx_unique": 3,
+      "mean": "2.0524631639193394"
+    },
+    "REGION_RATING_CLIENT_W_CITY": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1",
+      "max": "3",
+      "approx_unique": 3,
+      "mean": "2.031520823645333"
+    },
+    "WEEKDAY_APPR_PROCESS_START": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "FRIDAY",
+      "max": "WEDNESDAY",
+      "approx_unique": 7,
+      "mean": NaN
+    },
+    "HOUR_APPR_PROCESS_START": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "23",
+      "approx_unique": 24,
+      "mean": "12.063418869568894"
+    },
+    "REG_REGION_NOT_LIVE_REGION": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.015144173704355291"
+    },
+    "REG_REGION_NOT_WORK_REGION": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.05076891558350758"
+    },
+    "LIVE_REGION_NOT_WORK_REGION": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.04065870814377372"
+    },
+    "REG_CITY_NOT_LIVE_CITY": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.07817281333025486"
+    },
+    "REG_CITY_NOT_WORK_CITY": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.23045354475124466"
+    },
+    "LIVE_CITY_NOT_WORK_CITY": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.17955455252007246"
+    },
+    "ORGANIZATION_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Advertising",
+      "max": "XNA",
+      "approx_unique": 58,
+      "mean": NaN
+    },
+    "EXT_SOURCE_1": {
+      "type": "DOUBLE",
+      "null_pct": 56.38,
+      "min": "0.014568132412445587",
+      "max": "0.9626927705613059",
+      "approx_unique": 114701,
+      "mean": "0.5021298056566633"
+    },
+    "EXT_SOURCE_2": {
+      "type": "DOUBLE",
+      "null_pct": 0.21,
+      "min": "8.173616518884397e-08",
+      "max": "0.8549996664047012",
+      "approx_unique": 120013,
+      "mean": "0.5143926741308471"
+    },
+    "EXT_SOURCE_3": {
+      "type": "DOUBLE",
+      "null_pct": 19.83,
+      "min": "0.0005272652387098817",
+      "max": "0.8960095494948396",
+      "approx_unique": 843,
+      "mean": "0.5108529061799431"
+    },
+    "APARTMENTS_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 50.75,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 2376,
+      "mean": "0.11744049917464419"
+    },
+    "BASEMENTAREA_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 58.52,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3769,
+      "mean": "0.08844221905179997"
+    },
+    "YEARS_BEGINEXPLUATATION_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 48.78,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 278,
+      "mean": "0.9777348581622388"
+    },
+    "YEARS_BUILD_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 66.5,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 149,
+      "mean": "0.752471432592732"
+    },
+    "COMMONAREA_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 69.87,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3229,
+      "mean": "0.04462071541135077"
+    },
+    "ELEVATORS_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 53.3,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 249,
+      "mean": "0.07894151232417397"
+    },
+    "ENTRANCES_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 50.35,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 300,
+      "mean": "0.14972467006803286"
+    },
+    "FLOORSMAX_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 49.76,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 398,
+      "mean": "0.22628190703662995"
+    },
+    "FLOORSMIN_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 67.85,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 320,
+      "mean": "0.23189350049055513"
+    },
+    "LANDAREA_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 59.38,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3503,
+      "mean": "0.06633318417239706"
+    },
+    "LIVINGAPARTMENTS_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 68.35,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 1894,
+      "mean": "0.10077477495067036"
+    },
+    "LIVINGAREA_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 50.19,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 5153,
+      "mean": "0.10739901933259943"
+    },
+    "NONLIVINGAPARTMENTS_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 69.43,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 397,
+      "mean": "0.008808672617209754"
+    },
+    "NONLIVINGAREA_AVG": {
+      "type": "DOUBLE",
+      "null_pct": 55.18,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3228,
+      "mean": "0.028357757075796665"
+    },
+    "APARTMENTS_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 50.75,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 760,
+      "mean": "0.11423100693299341"
+    },
+    "BASEMENTAREA_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 58.52,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3633,
+      "mean": "0.08754321224758481"
+    },
+    "YEARS_BEGINEXPLUATATION_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 48.78,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 227,
+      "mean": "0.9770653729428811"
+    },
+    "YEARS_BUILD_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 66.5,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 154,
+      "mean": "0.7596373227337794"
+    },
+    "COMMONAREA_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 69.87,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3138,
+      "mean": "0.04255313775014607"
+    },
+    "ELEVATORS_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 53.3,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 26,
+      "mean": "0.07448973610916909"
+    },
+    "ENTRANCES_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 50.35,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 29,
+      "mean": "0.14519265864567923"
+    },
+    "FLOORSMAX_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 49.76,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 25,
+      "mean": "0.2223150474784652"
+    },
+    "FLOORSMIN_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 67.85,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 25,
+      "mean": "0.22805849255075566"
+    },
+    "LANDAREA_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 59.38,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3522,
+      "mean": "0.06495768445657676"
+    },
+    "LIVINGAPARTMENTS_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 68.35,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 708,
+      "mean": "0.1056448567494369"
+    },
+    "LIVINGAREA_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 50.19,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 5178,
+      "mean": "0.1059750504371223"
+    },
+    "NONLIVINGAPARTMENTS_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 69.43,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 163,
+      "mean": "0.008076387544282505"
+    },
+    "NONLIVINGAREA_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 55.18,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3359,
+      "mean": "0.02702231968598769"
+    },
+    "APARTMENTS_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 50.75,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 1170,
+      "mean": "0.11784992076593025"
+    },
+    "BASEMENTAREA_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 58.52,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3745,
+      "mean": "0.08795485466574712"
+    },
+    "YEARS_BEGINEXPLUATATION_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 48.78,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 242,
+      "mean": "0.9777522640693913"
+    },
+    "YEARS_BUILD_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 66.5,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 149,
+      "mean": "0.7557462721916253"
+    },
+    "COMMONAREA_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 69.87,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3275,
+      "mean": "0.04459510178529064"
+    },
+    "ELEVATORS_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 53.3,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 43,
+      "mean": "0.07807784431136153"
+    },
+    "ENTRANCES_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 50.35,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 45,
+      "mean": "0.14921278072868258"
+    },
+    "FLOORSMAX_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 49.76,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 50,
+      "mean": "0.22589659009259846"
+    },
+    "FLOORSMIN_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 67.85,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 48,
+      "mean": "0.23162493804934514"
+    },
+    "LANDAREA_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 59.38,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3641,
+      "mean": "0.06716874904939922"
+    },
+    "LIVINGAPARTMENTS_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 68.35,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 1106,
+      "mean": "0.101954473240726"
+    },
+    "LIVINGAREA_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 50.19,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 5097,
+      "mean": "0.10860673604899457"
+    },
+    "NONLIVINGAPARTMENTS_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 69.43,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 219,
+      "mean": "0.008651013330211305"
+    },
+    "NONLIVINGAREA_MEDI": {
+      "type": "DOUBLE",
+      "null_pct": 55.18,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 3326,
+      "mean": "0.028235920597261894"
+    },
+    "FONDKAPREMONT_MODE": {
+      "type": "VARCHAR",
+      "null_pct": 68.39,
+      "min": "not specified",
+      "max": "reg oper spec account",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "HOUSETYPE_MODE": {
+      "type": "VARCHAR",
+      "null_pct": 50.18,
+      "min": "block of flats",
+      "max": "terraced house",
+      "approx_unique": 3,
+      "mean": NaN
+    },
+    "TOTALAREA_MODE": {
+      "type": "DOUBLE",
+      "null_pct": 48.27,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 4980,
+      "mean": "0.1025466626854411"
+    },
+    "WALLSMATERIAL_MODE": {
+      "type": "VARCHAR",
+      "null_pct": 50.84,
+      "min": "Block",
+      "max": "Wooden",
+      "approx_unique": 7,
+      "mean": NaN
+    },
+    "EMERGENCYSTATE_MODE": {
+      "type": "BOOLEAN",
+      "null_pct": 47.4,
+      "min": "false",
+      "max": "true",
+      "approx_unique": 2,
+      "mean": NaN
+    },
+    "OBS_30_CNT_SOCIAL_CIRCLE": {
+      "type": "DOUBLE",
+      "null_pct": 0.33,
+      "min": "0.0",
+      "max": "348.0",
+      "approx_unique": 33,
+      "mean": "1.4222454239942575"
+    },
+    "DEF_30_CNT_SOCIAL_CIRCLE": {
+      "type": "DOUBLE",
+      "null_pct": 0.33,
+      "min": "0.0",
+      "max": "34.0",
+      "approx_unique": 10,
+      "mean": "0.1434206662533851"
+    },
+    "OBS_60_CNT_SOCIAL_CIRCLE": {
+      "type": "DOUBLE",
+      "null_pct": 0.33,
+      "min": "0.0",
+      "max": "344.0",
+      "approx_unique": 33,
+      "mean": "1.4052921791901856"
+    },
+    "DEF_60_CNT_SOCIAL_CIRCLE": {
+      "type": "DOUBLE",
+      "null_pct": 0.33,
+      "min": "0.0",
+      "max": "24.0",
+      "approx_unique": 9,
+      "mean": "0.10004894123788705"
+    },
+    "DAYS_LAST_PHONE_CHANGE": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-4292.0",
+      "max": "0.0",
+      "approx_unique": 3656,
+      "mean": "-962.8587883320868"
+    },
+    "FLAG_DOCUMENT_2": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "4.2274910491006824e-05"
+    },
+    "FLAG_DOCUMENT_3": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.7100233812774177"
+    },
+    "FLAG_DOCUMENT_4": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "8.129790479039775e-05"
+    },
+    "FLAG_DOCUMENT_5": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.015114906458630749"
+    },
+    "FLAG_DOCUMENT_6": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0880553866365756"
+    },
+    "FLAG_DOCUMENT_7": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.00019186305530533867"
+    },
+    "FLAG_DOCUMENT_8": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.08137595077899652"
+    },
+    "FLAG_DOCUMENT_9": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.00389579559755586"
+    },
+    "FLAG_DOCUMENT_10": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "2.276341334131137e-05"
+    },
+    "FLAG_DOCUMENT_11": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.003912055178513939"
+    },
+    "FLAG_DOCUMENT_12": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "6.503832383231819e-06"
+    },
+    "FLAG_DOCUMENT_13": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.003525077151711646"
+    },
+    "FLAG_DOCUMENT_14": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0029364803210291664"
+    },
+    "FLAG_DOCUMENT_15": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0012097128232811183"
+    },
+    "FLAG_DOCUMENT_16": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.009928100133003373"
+    },
+    "FLAG_DOCUMENT_17": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0002666571277125046"
+    },
+    "FLAG_DOCUMENT_18": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.008129790479039774"
+    },
+    "FLAG_DOCUMENT_19": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0005951006630657115"
+    },
+    "FLAG_DOCUMENT_20": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0005072989258920819"
+    },
+    "FLAG_DOCUMENT_21": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.0003349473677364387"
+    },
+    "AMT_REQ_CREDIT_BUREAU_HOUR": {
+      "type": "DOUBLE",
+      "null_pct": 13.5,
+      "min": "0.0",
+      "max": "4.0",
+      "approx_unique": 5,
+      "mean": "0.006402448193930645"
+    },
+    "AMT_REQ_CREDIT_BUREAU_DAY": {
+      "type": "DOUBLE",
+      "null_pct": 13.5,
+      "min": "0.0",
+      "max": "9.0",
+      "approx_unique": 9,
+      "mean": "0.0070002105326475985"
+    },
+    "AMT_REQ_CREDIT_BUREAU_WEEK": {
+      "type": "DOUBLE",
+      "null_pct": 13.5,
+      "min": "0.0",
+      "max": "8.0",
+      "approx_unique": 9,
+      "mean": "0.0343619356973142"
+    },
+    "AMT_REQ_CREDIT_BUREAU_MON": {
+      "type": "DOUBLE",
+      "null_pct": 13.5,
+      "min": "0.0",
+      "max": "27.0",
+      "approx_unique": 23,
+      "mean": "0.26739526000781977"
+    },
+    "AMT_REQ_CREDIT_BUREAU_QRT": {
+      "type": "DOUBLE",
+      "null_pct": 13.5,
+      "min": "0.0",
+      "max": "261.0",
+      "approx_unique": 11,
+      "mean": "0.26547414959848414"
+    },
+    "AMT_REQ_CREDIT_BUREAU_YEAR": {
+      "type": "DOUBLE",
+      "null_pct": 13.5,
+      "min": "0.0",
+      "max": "25.0",
+      "approx_unique": 24,
+      "mean": "1.899974435321363"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "rows": 1716428,
+  "n_columns": 17,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_CURR": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "100001",
+      "max": "456255",
+      "approx_unique": 296092,
+      "mean": "278214.9336447553"
+    },
+    "SK_ID_BUREAU": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "5000000",
+      "max": "6843457",
+      "approx_unique": 1706366,
+      "mean": "5924434.489031873"
+    },
+    "CREDIT_ACTIVE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Active",
+      "max": "Sold",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "CREDIT_CURRENCY": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "currency 1",
+      "max": "currency 4",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "DAYS_CREDIT": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-2922",
+      "max": "0",
+      "approx_unique": 3001,
+      "mean": "-1142.107684680045"
+    },
+    "CREDIT_DAY_OVERDUE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "2792",
+      "approx_unique": 948,
+      "mean": "0.8181665645165425"
+    },
+    "DAYS_CREDIT_ENDDATE": {
+      "type": "DOUBLE",
+      "null_pct": 6.15,
+      "min": "-42060.0",
+      "max": "31199.0",
+      "approx_unique": 13937,
+      "mean": "510.51736230309615"
+    },
+    "DAYS_ENDDATE_FACT": {
+      "type": "DOUBLE",
+      "null_pct": 36.92,
+      "min": "-42023.0",
+      "max": "0.0",
+      "approx_unique": 2857,
+      "mean": "-1017.43714806862"
+    },
+    "AMT_CREDIT_MAX_OVERDUE": {
+      "type": "DOUBLE",
+      "null_pct": 65.51,
+      "min": "0.0",
+      "max": "115987185.0",
+      "approx_unique": 67833,
+      "mean": "3825.4176612731003"
+    },
+    "CNT_CREDIT_PROLONG": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "9",
+      "approx_unique": 10,
+      "mean": "0.00641040579622332"
+    },
+    "AMT_CREDIT_SUM": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "585000000.0",
+      "approx_unique": 241096,
+      "mean": "354994.5919176721"
+    },
+    "AMT_CREDIT_SUM_DEBT": {
+      "type": "DOUBLE",
+      "null_pct": 15.01,
+      "min": "-4705600.32",
+      "max": "170100000.0",
+      "approx_unique": 227728,
+      "mean": "137085.11995216075"
+    },
+    "AMT_CREDIT_SUM_LIMIT": {
+      "type": "DOUBLE",
+      "null_pct": 34.48,
+      "min": "-586406.115",
+      "max": "4705600.32",
+      "approx_unique": 51948,
+      "mean": "6229.514980300506"
+    },
+    "AMT_CREDIT_SUM_OVERDUE": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "3756681.0",
+      "approx_unique": 1606,
+      "mean": "37.91275774165884"
+    },
+    "CREDIT_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Another type of loan",
+      "max": "Unknown type of loan",
+      "approx_unique": 15,
+      "mean": NaN
+    },
+    "DAYS_CREDIT_UPDATE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-41947",
+      "max": "372",
+      "approx_unique": 3045,
+      "mean": "-593.7483197663986"
+    },
+    "AMT_ANNUITY": {
+      "type": "DOUBLE",
+      "null_pct": 71.47,
+      "min": "0.0",
+      "max": "118453423.5",
+      "approx_unique": 39135,
+      "mean": "15712.757700077796"
+    }
+  }
+}

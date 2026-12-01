@@ -1,0 +1,47 @@
+"""Pipeline CLI. Each stage is independently runnable and idempotent:
+
+    python -m crp.pipeline validate      # ingest raw CSV -> parquet, validate, dataset cards
+"""
+from __future__ import annotations
+
+import argparse
+import logging
+import sys
+
+from crp.config import load_config, set_seed
+
+log = logging.getLogger("crp.pipeline")
+
+
+def stage_validate(cfg):
+    from crp.data.ingest import ingest
+    from crp.validation.cards import build_cards
+    from crp.validation.run import validate
+    ingest(cfg)
+    validate(cfg)          # raises DataValidationError -> non-zero exit
+    build_cards(cfg)
+
+
+STAGES = {"validate": stage_validate}
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="crp.pipeline")
+    ap.add_argument("stages", nargs="+", choices=[*STAGES, "all"])
+    ap.add_argument("--config", default=None)
+    args = ap.parse_args(argv)
+    cfg = load_config(args.config)
+    set_seed(cfg["seed"])
+    stages = list(STAGES) if "all" in args.stages else args.stages
+    for s in stages:
+        log.info("=== stage: %s ===", s)
+        try:
+            STAGES[s](cfg)
+        except Exception:
+            log.exception("stage %s failed", s)
+            return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

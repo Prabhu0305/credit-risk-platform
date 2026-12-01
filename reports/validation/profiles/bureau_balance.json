@@ -1,0 +1,31 @@
+{
+  "rows": 27299925,
+  "n_columns": 3,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_BUREAU": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "5001709",
+      "max": "6842888",
+      "approx_unique": 794543,
+      "mean": "6036297.332973552"
+    },
+    "MONTHS_BALANCE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-96",
+      "max": "0",
+      "approx_unique": 96,
+      "mean": "-30.74168665298531"
+    },
+    "STATUS": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "X",
+      "approx_unique": 8,
+      "mean": NaN
+    }
+  }
+}

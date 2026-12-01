@@ -1,0 +1,71 @@
+{
+  "rows": 10001358,
+  "n_columns": 8,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_PREV": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1000001",
+      "max": "2843499",
+      "approx_unique": 938874,
+      "mean": "1903216.5989568618"
+    },
+    "SK_ID_CURR": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "100001",
+      "max": "456255",
+      "approx_unique": 335597,
+      "mean": "278403.8633055631"
+    },
+    "MONTHS_BALANCE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-96",
+      "max": "-1",
+      "approx_unique": 96,
+      "mean": "-35.012587990550884"
+    },
+    "CNT_INSTALMENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.26,
+      "min": "1.0",
+      "max": "92.0",
+      "approx_unique": 74,
+      "mean": "17.089650453164907"
+    },
+    "CNT_INSTALMENT_FUTURE": {
+      "type": "DOUBLE",
+      "null_pct": 0.26,
+      "min": "0.0",
+      "max": "85.0",
+      "approx_unique": 80,
+      "mean": "10.483840388897706"
+    },
+    "NAME_CONTRACT_STATUS": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Active",
+      "max": "XNA",
+      "approx_unique": 9,
+      "mean": NaN
+    },
+    "SK_DPD": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "4231",
+      "approx_unique": 3395,
+      "mean": "11.606928279139693"
+    },
+    "SK_DPD_DEF": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "3595",
+      "approx_unique": 2335,
+      "mean": "0.654468423188131"
+    }
+  }
+}

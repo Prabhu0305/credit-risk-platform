@@ -1,0 +1,21 @@
+# secrets
+kaggle.json
+.env
+
+# environments / tools
+.venv/
+tools/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# data & generated artifacts (reproducible from the pipeline)
+data/raw/
+data/interim/
+data/features/
+data/monitoring/
+mlruns/
+mlflow.db
+artifacts/
+models/

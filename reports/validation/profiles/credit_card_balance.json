@@ -1,0 +1,191 @@
+{
+  "rows": 3840312,
+  "n_columns": 23,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_PREV": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1000018",
+      "max": "2843496",
+      "approx_unique": 110379,
+      "mean": "1904503.589899727"
+    },
+    "SK_ID_CURR": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "100006",
+      "max": "456250",
+      "approx_unique": 105324,
+      "mean": "278324.20728888694"
+    },
+    "MONTHS_BALANCE": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-96",
+      "max": "-1",
+      "approx_unique": 96,
+      "mean": "-34.52192061478338"
+    },
+    "AMT_BALANCE": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-420250.185",
+      "max": "1505902.185",
+      "approx_unique": 1316898,
+      "mean": "58300.15526185746"
+    },
+    "AMT_CREDIT_LIMIT_ACTUAL": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1350000",
+      "approx_unique": 183,
+      "mean": "153807.95740033622"
+    },
+    "AMT_DRAWINGS_ATM_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 19.52,
+      "min": "-6827.31",
+      "max": "2115000.0",
+      "approx_unique": 2264,
+      "mean": "5961.324822059306"
+    },
+    "AMT_DRAWINGS_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-6211.62",
+      "max": "2287098.315",
+      "approx_unique": 189469,
+      "mean": "7433.388179202621"
+    },
+    "AMT_DRAWINGS_OTHER_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 19.52,
+      "min": "0.0",
+      "max": "1529847.0",
+      "approx_unique": 1803,
+      "mean": "288.16958242463346"
+    },
+    "AMT_DRAWINGS_POS_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 19.52,
+      "min": "0.0",
+      "max": "2239274.16",
+      "approx_unique": 167952,
+      "mean": "2968.8048476830227"
+    },
+    "AMT_INST_MIN_REGULARITY": {
+      "type": "DOUBLE",
+      "null_pct": 7.95,
+      "min": "0.0",
+      "max": "202882.005",
+      "approx_unique": 325812,
+      "mean": "3540.204128515203"
+    },
+    "AMT_PAYMENT_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 20.0,
+      "min": "0.0",
+      "max": "4289207.445",
+      "approx_unique": 159688,
+      "mean": "10280.537702000318"
+    },
+    "AMT_PAYMENT_TOTAL_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "4278315.69",
+      "approx_unique": 190138,
+      "mean": "7588.856739464158"
+    },
+    "AMT_RECEIVABLE_PRINCIPAL": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-423305.82",
+      "max": "1472316.795",
+      "approx_unique": 1195651,
+      "mean": "55965.87690549742"
+    },
+    "AMT_RECIVABLE": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-420250.185",
+      "max": "1493338.185",
+      "approx_unique": 1389886,
+      "mean": "58088.81117667354"
+    },
+    "AMT_TOTAL_RECEIVABLE": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "-420250.185",
+      "max": "1493338.185",
+      "approx_unique": 1386931,
+      "mean": "58098.2854887372"
+    },
+    "CNT_DRAWINGS_ATM_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 19.52,
+      "min": "0.0",
+      "max": "51.0",
+      "approx_unique": 44,
+      "mean": "0.3094490334237611"
+    },
+    "CNT_DRAWINGS_CURRENT": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "165",
+      "approx_unique": 130,
+      "mean": "0.7031439112238798"
+    },
+    "CNT_DRAWINGS_OTHER_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 19.52,
+      "min": "0.0",
+      "max": "12.0",
+      "approx_unique": 11,
+      "mean": "0.004812496117128124"
+    },
+    "CNT_DRAWINGS_POS_CURRENT": {
+      "type": "DOUBLE",
+      "null_pct": 19.52,
+      "min": "0.0",
+      "max": "165.0",
+      "approx_unique": 133,
+      "mean": "0.5594791256807968"
+    },
+    "CNT_INSTALMENT_MATURE_CUM": {
+      "type": "DOUBLE",
+      "null_pct": 7.95,
+      "min": "0.0",
+      "max": "120.0",
+      "approx_unique": 124,
+      "mean": "20.825083817151313"
+    },
+    "NAME_CONTRACT_STATUS": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Active",
+      "max": "Signed",
+      "approx_unique": 7,
+      "mean": NaN
+    },
+    "SK_DPD": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "3260",
+      "approx_unique": 938,
+      "mean": "9.283667316613858"
+    },
+    "SK_DPD_DEF": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "3260",
+      "approx_unique": 374,
+      "mean": "0.3316220140446922"
+    }
+  }
+}

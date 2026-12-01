@@ -1,0 +1,303 @@
+{
+  "rows": 1670214,
+  "n_columns": 37,
+  "duplicate_rows": 0,
+  "columns": {
+    "SK_ID_PREV": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "1000001",
+      "max": "2845382",
+      "approx_unique": 1683560,
+      "mean": "1923089.1353305625"
+    },
+    "SK_ID_CURR": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "100001",
+      "max": "456255",
+      "approx_unique": 338401,
+      "mean": "278357.1740986484"
+    },
+    "NAME_CONTRACT_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Cash loans",
+      "max": "XNA",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "AMT_ANNUITY": {
+      "type": "DOUBLE",
+      "null_pct": 22.29,
+      "min": "0.0",
+      "max": "418058.145",
+      "approx_unique": 353358,
+      "mean": "15955.120659452157"
+    },
+    "AMT_APPLICATION": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "6905160.0",
+      "approx_unique": 89942,
+      "mean": "175233.86036042974"
+    },
+    "AMT_CREDIT": {
+      "type": "DOUBLE",
+      "null_pct": 0.0,
+      "min": "0.0",
+      "max": "6905160.0",
+      "approx_unique": 84700,
+      "mean": "196114.02121797943"
+    },
+    "AMT_DOWN_PAYMENT": {
+      "type": "DOUBLE",
+      "null_pct": 53.64,
+      "min": "-0.9",
+      "max": "3060045.0",
+      "approx_unique": 28705,
+      "mean": "6697.402138796699"
+    },
+    "AMT_GOODS_PRICE": {
+      "type": "DOUBLE",
+      "null_pct": 23.08,
+      "min": "0.0",
+      "max": "6905160.0",
+      "approx_unique": 89942,
+      "mean": "227847.2792833456"
+    },
+    "WEEKDAY_APPR_PROCESS_START": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "FRIDAY",
+      "max": "WEDNESDAY",
+      "approx_unique": 7,
+      "mean": NaN
+    },
+    "HOUR_APPR_PROCESS_START": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "23",
+      "approx_unique": 24,
+      "mean": "12.484181667738385"
+    },
+    "FLAG_LAST_APPL_PER_CONTRACT": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "N",
+      "max": "Y",
+      "approx_unique": 2,
+      "mean": NaN
+    },
+    "NFLAG_LAST_APPL_IN_DAY": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "0",
+      "max": "1",
+      "approx_unique": 2,
+      "mean": "0.9964675185335532"
+    },
+    "RATE_DOWN_PAYMENT": {
+      "type": "DOUBLE",
+      "null_pct": 53.64,
+      "min": "-1.4978763414307847e-05",
+      "max": "1.0",
+      "approx_unique": 198008,
+      "mean": "0.07963681542840424"
+    },
+    "RATE_INTEREST_PRIMARY": {
+      "type": "DOUBLE",
+      "null_pct": 99.64,
+      "min": "0.03478125354187918",
+      "max": "1.0",
+      "approx_unique": 145,
+      "mean": "0.18835688954982127"
+    },
+    "RATE_INTEREST_PRIVILEGED": {
+      "type": "DOUBLE",
+      "null_pct": 99.64,
+      "min": "0.3731501057082452",
+      "max": "1.0",
+      "approx_unique": 25,
+      "mean": "0.7735025434991828"
+    },
+    "NAME_CASH_LOAN_PURPOSE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Building a house or an annex",
+      "max": "XNA",
+      "approx_unique": 25,
+      "mean": NaN
+    },
+    "NAME_CONTRACT_STATUS": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Approved",
+      "max": "Unused offer",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "DAYS_DECISION": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-2922",
+      "max": "-1",
+      "approx_unique": 2999,
+      "mean": "-880.6796679946402"
+    },
+    "NAME_PAYMENT_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Cash through the bank",
+      "max": "XNA",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "CODE_REJECT_REASON": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "CLIENT",
+      "max": "XNA",
+      "approx_unique": 9,
+      "mean": NaN
+    },
+    "NAME_TYPE_SUITE": {
+      "type": "VARCHAR",
+      "null_pct": 49.12,
+      "min": "Children",
+      "max": "Unaccompanied",
+      "approx_unique": 7,
+      "mean": NaN
+    },
+    "NAME_CLIENT_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "New",
+      "max": "XNA",
+      "approx_unique": 4,
+      "mean": NaN
+    },
+    "NAME_GOODS_CATEGORY": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Additional Service",
+      "max": "XNA",
+      "approx_unique": 27,
+      "mean": NaN
+    },
+    "NAME_PORTFOLIO": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Cards",
+      "max": "XNA",
+      "approx_unique": 5,
+      "mean": NaN
+    },
+    "NAME_PRODUCT_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "XNA",
+      "max": "x-sell",
+      "approx_unique": 3,
+      "mean": NaN
+    },
+    "CHANNEL_TYPE": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "AP+ (Cash loan)",
+      "max": "Stone",
+      "approx_unique": 8,
+      "mean": NaN
+    },
+    "SELLERPLACE_AREA": {
+      "type": "BIGINT",
+      "null_pct": 0.0,
+      "min": "-1",
+      "max": "4000000",
+      "approx_unique": 2011,
+      "mean": "313.95111524630977"
+    },
+    "NAME_SELLER_INDUSTRY": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "Auto technology",
+      "max": "XNA",
+      "approx_unique": 11,
+      "mean": NaN
+    },
+    "CNT_PAYMENT": {
+      "type": "DOUBLE",
+      "null_pct": 22.29,
+      "min": "0.0",
+      "max": "84.0",
+      "approx_unique": 48,
+      "mean": "16.0540815603274"
+    },
+    "NAME_YIELD_GROUP": {
+      "type": "VARCHAR",
+      "null_pct": 0.0,
+      "min": "XNA",
+      "max": "middle",
+      "approx_unique": 5,
+      "mean": NaN
+    },
+    "PRODUCT_COMBINATION": {
+      "type": "VARCHAR",
+      "null_pct": 0.02,
+      "min": "Card Street",
+      "max": "POS others without interest",
+      "approx_unique": 17,
+      "mean": NaN
+    },
+    "DAYS_FIRST_DRAWING": {
+      "type": "DOUBLE",
+      "null_pct": 40.3,
+      "min": "-2922.0",
+      "max": "365243.0",
+      "approx_unique": 2771,
+      "mean": "342209.85503871535"
+    },
+    "DAYS_FIRST_DUE": {
+      "type": "DOUBLE",
+      "null_pct": 40.3,
+      "min": "-2892.0",
+      "max": "365243.0",
+      "approx_unique": 2812,
+      "mean": "13826.269336879443"
+    },
+    "DAYS_LAST_DUE_1ST_VERSION": {
+      "type": "DOUBLE",
+      "null_pct": 40.3,
+      "min": "-2801.0",
+      "max": "365243.0",
+      "approx_unique": 4485,
+      "mean": "33767.77405382746"
+    },
+    "DAYS_LAST_DUE": {
+      "type": "DOUBLE",
+      "null_pct": 40.3,
+      "min": "-2889.0",
+      "max": "365243.0",
+      "approx_unique": 2809,
+      "mean": "76582.40306413585"
+    },
+    "DAYS_TERMINATION": {
+      "type": "DOUBLE",
+      "null_pct": 40.3,
+      "min": "-2874.0",
+      "max": "365243.0",
+      "approx_unique": 2768,
+      "mean": "81992.34383828295"
+    },
+    "NFLAG_INSURED_ON_APPROVAL": {
+      "type": "DOUBLE",
+      "null_pct": 40.3,
+      "min": "0.0",
+      "max": "1.0",
+      "approx_unique": 2,
+      "mean": "0.3325701575190869"
+    }
+  }
+}

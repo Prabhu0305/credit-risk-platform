@@ -1,0 +1,90 @@
+# Central pipeline configuration. Every stage reads from here; nothing is hard-coded.
+project: credit-risk-platform
+seed: 42
+
+paths:
+  raw: data/raw                 # Kaggle CSVs (git-ignored)
+  interim: data/interim         # typed Parquet copies of the raw tables
+  features: data/features       # versioned feature sets: data/features/v<version>/
+  monitoring: data/monitoring   # reference / current batches for drift
+  reports: reports              # committed, human-readable outputs
+  models: models                # local model artefacts (embeddings, etc.)
+
+tables:   # logical name -> raw CSV file
+  application_train: application_train.csv
+  application_test: application_test.csv
+  bureau: bureau.csv
+  bureau_balance: bureau_balance.csv
+  previous_application: previous_application.csv
+  installments_payments: installments_payments.csv
+  credit_card_balance: credit_card_balance.csv
+  pos_cash_balance: POS_CASH_balance.csv
+
+validation:
+  # Referential checks: share of distinct child keys with no parent. Above the limit -> pipeline fails.
+  # Applicant links are hard (features are keyed on SK_ID_CURR). Loan-level links are soft: the
+  # first run failed at a flat 10% because credit_card_balance->previous_application is 10.9%
+  # orphaned (Kaggle's previous_application is not a complete loan master). Baselines observed:
+  # bureau_balance->bureau 5.3%, installments 3.9%, POS 4.0%, credit card 10.9%.
+  max_orphan_rate:
+    SK_ID_CURR: 0.0
+    SK_ID_BUREAU: 0.10
+    SK_ID_PREV: 0.15
+
+features:
+  version: "1.0.0"
+  engine: duckdb            # duckdb (default) | spark (behaviour features via PySpark)
+  # Point-in-time rule: only events strictly on/before the application date (day 0) are used.
+  as_of_day: 0
+  windows_months: [6, 12]
+
+split:
+  strategy: hash_group      # deterministic hash of SK_ID_CURR -> stable, group-aware assignment
+  group_key: SK_ID_CURR
+  val_frac: 0.15
+  test_frac: 0.15
+
+leakage:
+  max_single_feature_auc: 0.70   # |AUC - 0.5| + 0.5 above this is flagged as suspicious
+  max_abs_target_corr: 0.30
+
+model:
+  target: TARGET
+  approval_rate: 0.80            # business setting: approve the 80% lowest-risk applicants
+  excluded_features: [CODE_GENDER, NAME_FAMILY_STATUS]   # protected / sensitive, never used
+  logreg:
+    C: 0.1
+    max_iter: 2000
+  lightgbm:
+    n_estimators: 3000
+    learning_rate: 0.03
+    num_leaves: 31
+    min_child_samples: 100
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.6
+    reg_lambda: 5.0
+    early_stopping_rounds: 150
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: credit-risk-default
+  registered_model: credit-risk-default
+  champion_alias: champion
+
+embeddings:
+  version: "1.0.0"
+  dim: 16
+  hidden: [64, 32]
+  epochs: 15
+  batch_size: 1024
+  lr: 0.001
+  k_neighbours: 10
+
+monitoring:
+  # Alert thresholds (see docs/SOP.md for the response playbook)
+  psi_warn: 0.10
+  psi_alert: 0.25
+  drift_share_alert: 0.30        # share of features flagged as drifted by Evidently
+  prediction_psi_alert: 0.20
+  missing_rate_increase_alert: 0.10
